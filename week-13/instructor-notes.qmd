@@ -1834,7 +1834,38 @@ A stricter threshold, p \< .005. It cuts false positives, but it cuts power too,
 -   The Scheel, Schijen, and Lakens (2021) figures are not in Ritchie; they come from the existing notes. Verify before citing.
 -   Orben and Przybylski: Ritchie reports the number of defensible specifications ran from hundreds to (pared down) twenty thousand across their three datasets, so "thousands" is a fair summary.
 
-### Slide 46: Ethics and credibility are the same problem
+### Slide 46: What changed after registration became mandatory
+
+**Timing:** 2 minutes.
+
+**Script**
+
+Here's the picture behind the number from the last slide. Each dot is one large NHLBI-funded heart-disease trial, 1975 to 2012, plotted by publication year against the relative risk of its primary outcome. A relative risk below 1 means the treatment looked beneficial; around 1 means no effect; above 1 means harm.
+
+\[Point to the left side of the plot, before 2000.\] Before the vertical line, most trials cluster below 1: an active-looking literature, lots of circled plus-signs for "benefit."
+
+\[Point to the right side, after 2000.\] After the line, nearly everything sits right on 1. Trials stop finding effects.
+
+What happened at that line? Registration of primary outcomes on ClinicalTrials.gov became required around 2000. Once researchers had to say in advance what they were testing and how they'd measure success, they could no longer quietly switch to whichever outcome looked best after the fact.
+
+\[Click to reveal the key line.\]
+
+Seventeen of thirty trials, 57 percent, found a significant benefit before registration was required. After, two of twenty-five: 8 percent. The authors can't prove registration caused the drop; other things changed over the same decades too. But the size and timing of the shift are hard to explain any other way.
+
+**Ask students**
+
+-   Opening question to the room: "If nothing about these drugs changed, what explains almost all of them suddenly becoming null?" Good answer: the drugs probably never worked as well as the pre-2000 literature suggested; what changed was researchers' ability to report only the outcome that looked good.
+-   Follow-up: "Is this proof that preregistration works, or just a correlation?" Good answer: it's suggestive, not proof. Other things changed too, for example trial size, FDA guidance, journal policies. But the sharp break right at the registration cutoff is hard to explain otherwise.
+-   Close with: "This is what the fix on the last slide actually looks like, at the scale of an entire field."
+
+**Teaching detail**
+
+-   Kaplan and Irvin (2015), *PLoS ONE* 10(8): e0132382, "Likelihood of Null Effects of Large NHLBI Clinical Trials Has Increased over Time." 55 large NHLBI-funded cardiovascular trials of a drug or supplement, 1970–2012; 30 published before 2000, 25 in 2000 or later.
+-   Exact counts: 17/30 (57%) significant benefit before 2000; 2/25 (8%) after (chi-square = 12.2, df = 1, p = .0005).
+-   The "2000" cutoff is the authors' analytic choice, tied to ClinicalTrials.gov beginning to require prospective declaration of primary and secondary outcomes, itself rooted in the 1997 FDA Modernization Act; major journals added their own prospective-registration requirements shortly after 2001. There isn't one clean statute or date to cite; "around 2000" is the accurate phrasing.
+-   The authors are explicit that this is an association, not proof of causation, matching the caveat already given on the "Ideas for fixing it" slide.
+
+### Slide 47: Ethics and credibility are the same problem
 
 **Timing:** 2 minutes.
 
