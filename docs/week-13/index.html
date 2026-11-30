@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/tabby.min.js"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-3a01e2046221230fdceeea94b1ec5d67.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.6.30">
+
+  <meta name="author" content="COMM 5220 • Week 13">
+  <title>Research Ethics and Research Credibility</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="index_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="index_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="index_files/libs/revealjs/dist/theme/quarto-e26849964b1ca4f46627a886f61415fe.css">
+  <link href="index_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="index_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="index_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="index_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="index_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="index_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+
+  .callout {
+    margin-top: 1em;
+    margin-bottom: 1em;  
+    border-radius: .25rem;
+  }
+
+  .callout.callout-style-simple { 
+    padding: 0em 0.5em;
+    border-left: solid #acacac .3rem;
+    border-right: solid 1px silver;
+    border-top: solid 1px silver;
+    border-bottom: solid 1px silver;
+    display: flex;
+  }
+
+  .callout.callout-style-default {
+    border-left: solid #acacac .3rem;
+    border-right: solid 1px silver;
+    border-top: solid 1px silver;
+    border-bottom: solid 1px silver;
+  }
+
+  .callout .callout-body-container {
+    flex-grow: 1;
+  }
+
+  .callout.callout-style-simple .callout-body {
+    font-size: 1rem;
+    font-weight: 400;
+  }
+
+  .callout.callout-style-default .callout-body {
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+
+  .callout.callout-titled.callout-style-simple .callout-body {
+    margin-top: 0.2em;
+  }
+
+  .callout:not(.callout-titled) .callout-body {
+      display: flex;
+  }
+
+  .callout:not(.no-icon).callout-titled.callout-style-simple .callout-content {
+    padding-left: 1.6em;
+  }
+
+  .callout.callout-titled .callout-header {
+    padding-top: 0.2em;
+    margin-bottom: -0.2em;
+  }
+
+  .callout.callout-titled .callout-title  p {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+  }
+    
+  .callout.callout-titled.callout-style-simple .callout-content  p {
+    margin-top: 0;
+  }
+
+  .callout.callout-titled.callout-style-default .callout-content  p {
+    margin-top: 0.7em;
+  }
+
+  .callout.callout-style-simple div.callout-title {
+    border-bottom: none;
+    font-size: .9rem;
+    font-weight: 600;
+    opacity: 75%;
+  }
+
+  .callout.callout-style-default  div.callout-title {
+    border-bottom: none;
+    font-weight: 600;
+    opacity: 85%;
+    font-size: 0.9rem;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+  }
+
+  .callout.callout-style-default div.callout-content {
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+  }
+
+  .callout.callout-style-simple .callout-icon::before {
+    height: 1rem;
+    width: 1rem;
+    display: inline-block;
+    content: "";
+    background-repeat: no-repeat;
+    background-size: 1rem 1rem;
+  }
+
+  .callout.callout-style-default .callout-icon::before {
+    height: 0.9rem;
+    width: 0.9rem;
+    display: inline-block;
+    content: "";
+    background-repeat: no-repeat;
+    background-size: 0.9rem 0.9rem;
+  }
+
+  .callout-title {
+    display: flex
+  }
+    
+  .callout-icon::before {
+    margin-top: 1rem;
+    padding-right: .5rem;
+  }
+
+  .callout.no-icon::before {
+    display: none !important;
+  }
+
+  .callout.callout-titled .callout-body > .callout-content > :last-child {
+    padding-bottom: 0.5rem;
+    margin-bottom: 0;
+  }
+
+  .callout.callout-titled .callout-icon::before {
+    margin-top: .5rem;
+    padding-right: .5rem;
+  }
+
+  .callout:not(.callout-titled) .callout-icon::before {
+    margin-top: 1rem;
+    padding-right: .5rem;
+  }
+
+  /* Callout Types */
+
+  div.callout-note {
+    border-left-color: #4582ec !important;
+  }
+
+  div.callout-note .callout-icon::before {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAEU0lEQVRYCcVXTWhcVRQ+586kSUMMxkyaElstCto2SIhitS5Ek8xUKV2poatCcVHtUlFQk8mbaaziwpWgglJwVaquitBOfhQXFlqlzSJpFSpIYyXNjBNiTCck7x2/8/LeNDOZxDuEkgOXe++553zfefee+/OYLOXFk3+1LLrRdiO81yNqZ6K9cG0P3MeFaMIQjXssE8Z1JzLO9ls20MBZX7oG8w9GxB0goaPrW5aNMp1yOZIa7Wv6o2ykpLtmAPs/vrG14Z+6d4jpbSKuhdcSyq9wGMPXjonwmESXrriLzFGOdDBLB8Y6MNYBu0dRokSygMA/mrun8MGFN3behm6VVAwg4WR3i6FvYK1T7MHo9BK7ydH+1uurECoouk5MPRyVSBrBHMYwVobG2aOXM07sWrn5qgB60rc6mcwIDJtQrnrEr44kmy+UO9r0u9O5/YbkS9juQckLed3DyW2XV/qWBBB3ptvI8EUY3I9p/67OW+g967TNr3Sotn3IuVlfMLVnsBwH4fsnebJvyGm5GeIUA3jljERmrv49SizPYuq+z7c2H/jlGC+Ghhupn/hcapqmcudB9jwJ/3jvnvu6vu5lVzF1fXyZuZZ7U8nRmVzytvT+H3kilYvH09mLWrQdwFSsFEsxFVs5fK7A0g8gMZjbif4ACpKbjv7gNGaD8bUrlk8x+KRflttr22JEMRUbTUwwDQScyzPgedQHZT0xnx7ujw2jfVfExwYHwOsDTjLdJ2ebmeQIlJ7neo41s/DrsL3kl+W2lWvAga0tR3zueGr6GL78M3ifH0rGXrBC2aAR8uYcIA5gwV8zIE8onoh8u0Fca/ciF7j1uOzEnqcIm59sEXoGc0+z6+H45V1CvAvHcD7THztu669cnp+L0okAeIc6zjbM/24LgGM1gZk7jnRu1aQWoU9sfUOuhrmtaPIO3YY1KLLWZaEO5TKUbMY5zx8W9UJ6elpLwKXbsaZ4EFl7B4bMtDv0iRipKoDQT2sNQI9b1utXFdYisi+wzZ/ri/1m7QfDgEuvgUUEIJPq3DhX/5DWNqIXDOweC2wvIR90Oq3lDpdMIgD2r0dXvGdsEW5H6x6HLRJYU7C69VefO1x8Gde1ZFSJLfWS1jbCnhtOPxmpfv2LXOA2Xk2tvnwKKPFuZ/oRmwBwqRQDcKNeVQkYcOjtWVBuM/JuYw5b6isojIkYxyYAFn5K7ZBF10fea52y8QltAg6jnMqNHFBmGkQ1j+U43HMi2xMar1Nv0zGsf1s8nUsmUtPOOrbFIR8bHFDMB5zL13Gmr/kGlCkUzedTzzmzsaJXhYawnA3UmARpiYj5ooJZiUoxFRtK3X6pgNPv+IZVPcnwbOl6f+aBaO1CNvPW9n9LmCp01nuSaTRF2YxHqZ8DYQT6WsXT+RD6eUztwYLZ8rM+rcPxamv1VQzFUkzFXvkiVrySGQgJNvXHJAxiU3/NwiC03rSf05VBaPtu/Z7/B8Yn/w7eguloAAAAAElFTkSuQmCC');
+  }
+
+  div.callout-note.callout-style-default .callout-title {
+    background-color: #dae6fb
+  }
+
+  div.callout-important {
+    border-left-color: #d9534f !important;
+  }
+
+  div.callout-important .callout-icon::before {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAEKklEQVRYCcVXTWhcVRS+575MJym48A+hSRFr00ySRQhURRfd2HYjk2SSTokuBCkU2o0LoSKKraKIBTcuFCoidGFD08nkBzdREbpQ1EDNIv8qSGMFUboImMSZd4/f9zJv8ibJMC8xJQfO3HPPPef7zrvvvnvviIkpC9nsw0UttFunbUhpFzFtarSd6WJkStVMw5xyVqYTvkwfzuf/5FgtkVoB0729j1rjXwThS7Vio+Mo6DNnvLfahoZ+i/o32lULuJ3NNiz7q6+pyAUkJaFF6JwaM2lUJlV0MlnQn5aTRbEu0SEqHUa0A4AdiGuB1kFXRfVyg5d87+Dg4DL6m2TLAub60ilj7A1Ec4odSAc8X95sHh7+ZRPCFo6Fnp7HfU/fBng/hi10CjCnWnJjsxvDNxWw0NfV6Rv5GgP3I3jGWXumdTD/3cbEOP2ZbOZp69yniG3FQ9z1jD7bnBu9Fc2tKGC2q+uAJOQHBDRiZX1x36o7fWBs7J9ownbtO+n0/qWkvW7UPIfc37WgT6ZGR++EOJyeQDSb9UB+DZ1G6DdLDzyS+b/kBCYGsYgJbSQHuThGKRcw5xdeQf8YdNHsc6ePXrlSYMBuSIAFTGAtQo+VuALo4BX83N190NWZWbynBjhOHsmNfFWLeL6v+ynsA58zDvvAC8j5PkbOcXCMg2PZFk3q8MjI7WAG/Dp9AwP7jdGBOOQkAvlFUB+irtm16I1Zw9YBcpGTGXYmk3kQIC/Cds55l+iMI3jqhjAuaoe+am2Jw5GT3Nbz3CkE12NavmzN5+erJW7046n/CH1RO/RVa8lBLozXk9uqykkGAyRXLWlLv5jyp4RFsG5vGVzpDLnIjTWgnRy2Rr+tDKvRc7Y8AyZq10jj8DqXdnIRNtFZb+t/ZRtXcDiVnzpqx8mPcDWxgARUqx0W1QB9MeUZiNrV4qP+Ehc+BpNgATsTX8ozYKL2NtFYAHc84fG7ndxUPr+AR/iQSns7uSUufAymwDOb2+NjK27lEFocm/EE2WpyIy/Hi66MWuMKJn8RvxIcj87IM5Vh9663ziW36kR0HNenXuxmfaD8JC7tfKbrhFr7LiZCrMjrzTeGx+PmkosrkNzW94ObzwocJ7A1HokLolY+AvkTiD/q1H0cN48c5EL8Crkttsa/AXQVDmutfyku0E7jShx49XqV3MFK8IryDhYVbj7Sj2P2eBxwcXoe8T8idsKKPRcnZw1b+slFTubwUwhktrfnAt7J++jwQtLZcm3sr9LQrjRzz6cfMv9aLvgmnAGvpoaGLxM4mAEaLV7iAzQ3oU0IvD5x9ix3yF2RAAuYAOO2f7PEFWCXZ4C9Pb2UsgDeVnFSpbFK7/IWu7TPTvBqzbGdCHOJQSxiEjt6IyZmxQyEJHv6xyQsYk//moVFsN2zP6fRImjfq7/n/wFDguUQFNEwugAAAABJRU5ErkJggg==');
+  }
+
+  div.callout-important.callout-style-default .callout-title {
+    background-color: #f7dddc
+  }
+
+  div.callout-warning {
+    border-left-color: #f0ad4e !important;
+  }
+
+  div.callout-warning .callout-icon::before {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAETklEQVRYCeVWW2gcVRg+58yaTUnizqbipZeX4uWhBEniBaoUX1Ioze52t7sRq6APio9V9MEaoWlVsFasRq0gltaAPuxms8lu0gcviE/FFOstVbSIxgcv6SU7EZqmdc7v9+9mJtNks51NTUH84ed889/PP+cmxP+d5FIbMJmNbpREu4WUkiTtCicKny0l1pIKmBzovF2S+hIJHX8iEu3hZJ5lNZGqyRrGSIQpq15AzF28jgpeY6yk6GVdrfFqdrD6Iw+QlB8g0YS2g7dyQmXM/IDhBhT0UCiRf59lfqmmDvzRt6kByV/m4JjtzuaujMUM2c5Z2d6JdKrRb3K2q6mA+oYVz8JnDdKPmmNthzkAk/lN63sYPgevrguc72aZX/L9C6x09GYyxBgCX4NlvyGUHOKELlm5rXeR1kchuChJt4SSwyddZRXgvwMGvYo4QSlk3/zkHD8UHxwVJA6zjZZqP8v8kK8OWLnIZtLyCAJagYC4rTGW/9Pqj92N/c+LUaAj27movwbi19tk/whRCIE7Q9vyI6yvRpftAKVTdUjOW40X3h5OXsKCdmFcx0xlLJoSuQngnrJe7Kcjm4OMq9FlC7CMmScQANuNvjfP3PjGXDBaUQmbp296S5L4DrpbrHN1T87ZVEZVCzg1FF0Ft+dKrlLukI+/c9ENo+TvlTDbYFvuKPtQ9+l052rXrgKoWkDAFnvh0wTOmYn8R5f4k/jN/fZiCM1tQx9jQQ4ANhqG4hiL0qIFTGViG9DKB7GYzgubnpofgYRwO+DFjh0Zin2m4b/97EDkXkc+f6xYAPX0KK2I/7fUQuwzuwo/L3AkcjugPNixC8cHf0FyPjWlItmLxWw4Ou9YsQCr5fijMGoD/zpdRy95HRysyXA74MWOnscpO4j2y3HAVisw85hX5+AFBRSHt4ShfLFkIMXTqyKFc46xdzQM6XbAi702a7sy04J0+feReMFKp5q9esYLCqAZYw/k14E/xcLLsFElaornTuJB0svMuJINy8xkIYuL+xPAlWRceH6+HX7THJ0djLUom46zREu7tTkxwmf/FdOZ/sh6Q8qvEAiHpm4PJ4a/doJe0gH1t+aHRgCzOvBvJedEK5OFE5jpm4AGP2a8Dxe3gGJ/pAutug9Gp6he92CsSsWBaEcxGx0FHytmIpuqGkOpldqNYQK8cSoXvd+xLxXADw0kf6UkJNFtdo5MOgaLjiQOQHcn+A6h5NuL2s0qsC2LOM75PcF3yr5STuBSAcGG+meA14K/CI21HcS4LBT6tv0QAh8Dr5l93AhZzG5ZJ4VxAqdZUEl9z7WJ4aN+svMvwHHL21UKTd1mqvChH7/Za5xzXBBKrUcB0TQ+Ulgkfbi/H/YT5EptrGzsEK7tR1B7ln9BBwckYfMiuSqklSznIuoIIOM42MQO+QnduCoFCI0bpkzjCjddHPN/F+2Yu+sd9bKNpVwHhbS3LluK/0zgfwD0xYI5dXuzlQAAAABJRU5ErkJggg==');
+  }
+
+  div.callout-warning.callout-style-default .callout-title {
+    background-color: #fcefdc
+  }
+
+  div.callout-tip {
+    border-left-color: #02b875 !important;
+  }
+
+  div.callout-tip .callout-icon::before {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAADr0lEQVRYCe1XTWgTQRj9ZjZV8a9SPIkKgj8I1bMHsUWrqYLVg4Ue6v9BwZOxSYsIerFao7UiUryIqJcqgtpimhbBXoSCVxUFe9CTiogUrUp2Pt+3aUI2u5vdNh4dmMzOzHvvezuz8xNFM0mjnbXaNu1MvFWRXkXEyE6aYOYJpdW4IXuA4r0fo8qqSMDBU0v1HJUgVieAXxzCsdE/YJTdFcVIZQNMyhruOMJKXYFoLfIfIvVIMWdsrd+Rpd86ZmyzzjJmLStqRn0v8lzkb4rVIXvnpScOJuAn2ACC65FkPzEdEy4TPWRLJ2h7z4cArXzzaOdKlbOvKKX25Wl00jSnrwVxAg3o4dRxhO13RBSdNvH0xSARv3adTXbBdTf64IWO2vH0LT+cv4GR1DJt+DUItaQogeBX/chhbTBxEiZ6gftlDNXTrvT7co4ub5A6gp9HIcHvzTa46OS5fBeP87Qm0fQkr4FsYgVQ7Qg+ZayaDg9jhg1GkWj8RG6lkeSacrrHgDaxdoBiZPg+NXV/KifMuB6//JmYH4CntVEHy/keA6x4h4CU5oFy8GzrBS18cLJMXcljAKB6INjWsRcuZBWVaS3GDrqB7rdapVIeA+isQ57Eev9eCqzqOa81CY05VLd6SamW2wA2H3SiTbnbSxmzfp7WtKZkqy4mdyAlGx7ennghYf8voqp9cLSgKdqNfa6RdRsAAkPwRuJZNbpByn+RrJi1RXTwdi8RQF6ymDwGMAtZ6TVE+4uoKh+MYkcLsT0Hk8eAienbiGdjJHZTpmNjlbFJNKDVAp2fJlYju6IreQxQ08UJDNYdoLSl6AadO+fFuCQqVMB1NJwPm69T04Wv5WhfcWyfXQB+wXRs1pt+nCknRa0LVzSA/2B+a9+zQJadb7IyyV24YAxKp2Jqs3emZTuNnKxsah+uabKbMk7CbTgJx/zIgQYErIeTKRQ9yD9wxVof5YolPHqaWo7TD6tJlh7jQnK5z2n3+fGdggIOx2kaa2YI9QWarc5Ce1ipNWMKeSG4DysFF52KBmTNMmn5HqCFkwy34rDg05gDwgH3bBi+sgFhN/e8QvRn8kbamCOhgrZ9GJhFDgfcMHzFb6BAtjKpFhzTjwv1KCVuxHvCbsSiEz4CANnj84cwHdFXAbAOJ4LTSAawGWFn5tDhLMYz6nWeU2wJfIhmIJBefcd/A5FWQWGgrWzyORZ3Q6HuV+Jf0Bj+BTX69fm1zWgK7By1YTXchFDORywnfQ7GpzOo6S+qECrsx2ifVQAAAABJRU5ErkJggg==');
+  }
+
+  div.callout-tip.callout-style-default .callout-title {
+    background-color: #ccf1e3
+  }
+
+  div.callout-caution {
+    border-left-color: #fd7e14 !important;
+  }
+
+  div.callout-caution .callout-icon::before {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAACV0lEQVRYCdVWzWoUQRCuqp2ICBLJXgITZL1EfQDBW/bkzUMUD7klD+ATSHBEfAIfQO+iXsWDxJsHL96EHAwhgzlkg8nBg25XWb0zIb0zs9muYYWkoKeru+vn664fBqElyZNuyh167NXJ8Ut8McjbmEraKHkd7uAnAFku+VWdb3reSmRV8PKSLfZ0Gjn3a6Xlcq9YGb6tADjn+lUfTXtVmaZ1KwBIvFI11rRXlWlatwIAAv2asaa9mlB9wwygiDX26qaw1yYPzFXg2N1GgG0FMF8Oj+VIx7E/03lHx8UhvYyNZLN7BwSPgekXXLribw7w5/c8EF+DBK5idvDVYtEEwMeYefjjLAdEyQ3M9nfOkgnPTEkYU+sxMq0BxNR6jExrAI31H1rzvLEfRIdgcv1XEdj6QTQAS2wtstEALLG1yEZ3QhH6oDX7ExBSFEkFINXH98NTrme5IOaaA7kIfiu2L8A3qhH9zRbukdCqdsA98TdElyeMe5BI8Rs2xHRIsoTSSVFfCFCWGPn9XHb4cdobRIWABNf0add9jakDjQJpJ1bTXOJXnnRXHRf+dNL1ZV1MBRCXhMbaHqGI1JkKIL7+i8uffuP6wVQAzO7+qVEbF6NbS0LJureYcWXUUhH66nLR5rYmva+2tjRFtojkM2aD76HEGAD3tPtKM309FJg5j/K682ywcWJ3PASCcycH/22u+Bh7Aa0ehM2Fu4z0SAE81HF9RkB21c5bEn4Dzw+/qNOyXr3DCTQDMBOdhi4nAgiFDGCinIa2owCEChUwD8qzd03PG+qdW/4fDzjUMcE1ZpIAAAAASUVORK5CYII=');
+  }
+
+  div.callout-caution.callout-style-default .callout-title {
+    background-color: #ffe5d0
+  }
+
+  </style>
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Research Ethics and Research Credibility</h1>
+  <p class="subtitle">Can we justify what we do, and believe what we find?</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+COMM 5220 • Week 13 
+</div>
+</div>
+</div>
+
+</section>
+<section id="route" class="slide level2">
+<h2>Today’s route</h2>
+<div class="roadmap">
+<table class="caption-top">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 62%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 · Ethics in the digital era</td>
+<td>What may we do to people, and with their data, without asking?</td>
+</tr>
+<tr class="even">
+<td>1b · Facebook and Meta</td>
+<td>What happens when the lab belongs to a platform?</td>
+</tr>
+<tr class="odd">
+<td>2 · Replication</td>
+<td>Why do so many published findings fail, and what can we change?</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Readings:</strong> Salganik, <em>Bit by Bit</em>, ch.&nbsp;6 · AoIR, <em>Internet Research: Ethical Guidelines 3.0</em> · Ritchie, <em>Science Fictions</em>, chs.&nbsp;2, 4, 8</p>
+</section>
+<section id="warmup-vote" class="slide level2">
+<h2>Would you approve these studies?</h2>
+<p>For each: would you <strong>approve</strong> it, <strong>approve it with changes</strong>, or <strong>reject</strong> it? Why?</p>
+<div class="question-list">
+<p><strong>A.</strong> For one week, randomly hide some posts with positive words from some users’ feeds, and posts with negative words from others’, for 700,000 social media users. Measure what they post. <em>Goal: test whether emotions spread from person to person through social networks.</em></p>
+<p><strong>B.</strong> Email 6,500 professors pretending to be prospective PhD students asking to meet. Vary whether the name suggests a white, Black, Hispanic, Indian, or Chinese man or woman. Count who gets a reply. <em>Goal: measure whether faculty treat students differently by race and gender before they even apply.</em></p>
+<p><strong>C.</strong> Before a social media site shuts down, a programmer exploits a security flaw to archive nearly all its public posts and videos, including GPS locations embedded in the videos. You analyze the archive. <em>Goal: understand how a violent political event was organized and who took part.</em></p>
+<p><strong>D.</strong> Mail 100,000 voters a guide placing nonpartisan judicial candidates on a liberal–conservative scale, printed with the state seal. <em>Goal: test whether information about candidates’ ideology changes how people vote in low-information races.</em></p>
+</div>
+</section>
+<section id="part-ethics" class="slide level2 section-title">
+<h2>Part 1 · Ethics in the digital era</h2>
+<p><span class="kicker">Part 1 of 2 · Salganik, <em>Bit by Bit</em>, ch.&nbsp;6, and the AoIR guidelines</span></p>
+<blockquote>
+<p>“Researchers … have more power over participants than in the past … and the rules about how that power should be used are not yet clear.”</p>
+</blockquote>
+</section>
+<section id="digital-different" class="slide level2">
+<h2>Why digital is different</h2>
+<div class="two-column">
+<div class="column">
+<h3 id="two-new-powers">Two new powers</h3>
+<p><strong>Observe</strong> at scale: every click, post, and location, often kept forever</p>
+<p><strong>Intervene</strong> at scale: change what millions see, without their knowledge</p>
+</div><div class="column">
+<h3 id="why-the-rules-lag">Why the rules lag</h3>
+<ul>
+<li>Capabilities change faster than rules</li>
+<li>Norms like “privacy” are still contested</li>
+<li>Research now mixes contexts: a company’s terms of service vs.&nbsp;a university’s IRB</li>
+</ul>
+</div></div>
+<div class="fragment key-line">
+<p>“In chapter 4, I taught you how to do it.” You don’t need a tech company to run an experiment on thousands of people.</p>
+</div>
+<div class="source">
+<p>Source: Salganik (2018), section 6.3.</p>
+</div>
+</section>
+<section id="case-ec" class="slide level2">
+<h2>Case 1: Emotional Contagion (2012/2014)</h2>
+<div class="two-column">
+<div class="column">
+<p><strong>Design:</strong> for one week in January 2012, Facebook randomly reduced positive or negative posts in <strong>689,003</strong> users’ News Feeds.</p>
+<p><strong>Result:</strong> users exposed to fewer positive posts wrote slightly fewer positive words: about <strong>one emotional word per thousand</strong>. Effects of <strong>d = 0.001 to 0.02</strong>. A “small” effect is usually d = 0.2.</p>
+</div><div class="column">
+<p><strong>The outcry:</strong></p>
+<ul>
+<li>No consent beyond the terms of service</li>
+<li>No meaningful outside ethics review</li>
+<li><em>PNAS</em> added an “Editorial Expression of Concern”</li>
+</ul>
+</div></div>
+<div class="fragment">
+<p>The data policy users “agreed to” added the word <strong>research</strong> in May 2012, <strong>four months after</strong> the study. Cornell’s IRB said its researcher wasn’t “directly engaged,” so <strong>no IRB reviewed it</strong>.</p>
+</div>
+<div class="fragment key-line">
+<p>The effect was tiny. Does that make the study more defensible, or less? And whose job was the ethics review?</p>
+</div>
+<div class="source">
+<p>Sources: Kramer, Guillory, and Hancock (2014), <em>PNAS</em>; Hill (2014), <em>Forbes</em>; Cornell statement (June 30, 2014); Salganik (2018), section 6.2.</p>
+</div>
+</section>
+<section id="case-parler" class="slide level2">
+<h2>Case 2: Parler and January 6 (2021)</h2>
+<ul>
+<li><strong>Parler</strong>, a social platform popular on the right, was used by many people at the <strong>January 6</strong> Capitol riot.</li>
+<li>Before it went offline on January 10, 2021, a hacker exploited weak security to archive about <strong>99%</strong> of its public posts and about <strong>a million videos</strong>, reportedly including some posts users had deleted.</li>
+<li>The raw videos still had <strong>GPS coordinates</strong>. Journalists mapped about <strong>70,000</strong> geolocated posts, hundreds near the Capitol that day. The FBI, journalists, and amateur “sedition hunters” used the archive; one site ran <strong>facial recognition</strong> on the videos.</li>
+<li>Researchers studied Parler too: some analyzed the leaked archive; others built their own scrape of <strong>183 million</strong> posts.</li>
+</ul>
+<div class="fragment key-line">
+<p>Nobody consented, and some of the people identified committed crimes. May researchers use this archive? For what?</p>
+</div>
+<div class="source">
+<p>Sources: Gizmodo, TechCrunch, Threatpost, and Vice reporting (January 2021); Aliapoulios et al.&nbsp;(2021); Redding, Ang, and Bhunia (2022); New America, “Parler and the Road to the Capitol Attack.”</p>
+</div>
+</section>
+
+
+
+<section id="principles" class="slide level2">
+<h2>Four principles</h2>
+<div class="question-list">
+<p><strong>Respect for persons.</strong> Treat people as autonomous; don’t do things to them without consent, even if you think it’s harmless.</p>
+<p><strong>Beneficence.</strong> Do no harm; maximize benefits and minimize risks, including risks to people outside the study.</p>
+<p><strong>Justice.</strong> Distribute the burdens and benefits of research fairly.</p>
+<p><strong>Respect for law and public interest.</strong> Comply with law and terms of service, or break them openly; be transparent and accountable.</p>
+</div>
+<div class="fragment key-line">
+<p>Quick test: would you be comfortable if your procedures were on the front page of your hometown newspaper?</p>
+</div>
+<div class="source">
+<p>Sources: Belmont Report (1979); Menlo Report (2011); Salganik (2018), section 6.4.</p>
+</div>
+</section>
+<section id="case-principles" class="slide level2">
+<h2>The cases, principle by principle</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Respect for persons</th>
+<th>Beneficence</th>
+<th>Justice</th>
+<th>Respect for law and public interest</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Emotional Contagion</strong></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even">
+<td><strong>Parler archive</strong></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="odd">
+<td><strong>Professor audit</strong></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="fragment key-line">
+<p>Which principle does each study strain most? Where do two principles pull in opposite directions?</p>
+</div>
+</section>
+<section id="case-principles-answers" class="slide level2">
+<h2>The cases, principle by principle: one reading</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Respect for persons</th>
+<th>Beneficence</th>
+<th>Justice</th>
+<th>Respect for law and public interest</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Emotional Contagion</strong></td>
+<td>No consent beyond terms of service</td>
+<td>Tiny effect; far more people than needed</td>
+<td>Fair: users bore the risk and share the benefit</td>
+<td>No IRB review; possible state-law issue</td>
+</tr>
+<tr class="even">
+<td><strong>Parler archive</strong></td>
+<td>No consent; deleted posts kept</td>
+<td>Accountability vs.&nbsp;harm to bystanders, misidentified</td>
+<td>Risk on everyone in the archive; benefit to others</td>
+<td>Obtained by exploiting a security flaw</td>
+</tr>
+<tr class="odd">
+<td><strong>Professor audit</strong></td>
+<td>Deception; debrief only afterward</td>
+<td>Small cost per person; large social benefit</td>
+<td>Professors bear burden; ignored students benefit</td>
+<td>IRB-approved; accepted design</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="consent" class="slide level2">
+<h2>Difficulty 1: consent</h2>
+<div class="two-column">
+<div class="column">
+<p><strong>An audit study of professors.</strong> <strong>6,548</strong> faculty got an email from a “prospective PhD student” asking to meet. The names signaled race and gender. The professors were <strong>deceived</strong>, spent time replying, and never consented.</p>
+<p>Asking to meet next week, white men got access <strong>26%</strong> more often than women and minorities.</p>
+</div><div class="column">
+<div class="fragment">
+<h3 id="why-audit-studies-get-approved">Why audit studies get approved</h3>
+<p>Small harm to each person · large social benefit · no other way to measure discrimination</p>
+<h3 id="salganiks-rule">Salganik’s rule</h3>
+<p>Not “informed consent for everything,” but “<strong>some form of consent for most research</strong>.”</p>
+</div>
+</div></div>
+<div class="source">
+<p>Sources: Milkman, Akinola, and Chugh (2012), <em>Psychological Science</em>; Salganik (2018), section 6.6.1.</p>
+</div>
+</section>
+<section id="info-risk" class="slide level2">
+<h2>Difficulty 2: informational risk</h2>
+<div class="question-list">
+<p><strong>Massachusetts, 1990s.</strong> State employees’ health records released with names removed. Latanya Sweeney bought the Cambridge voter rolls for $20, matched ZIP, birth date, and sex, and mailed <strong>Governor Weld his own medical records</strong>.</p>
+<p><strong>Netflix Prize, 2006.</strong> 100 million movie ratings, names removed. Researchers re-identified users by matching to IMDb reviews. A closeted lesbian mother joined a lawsuit.</p>
+<p><strong>NYC taxis, 2013.</strong> Released trip records let a data scientist trace riders from a strip club to their home addresses.</p>
+<p><strong>Parler, 2021.</strong> Uploaded videos kept their GPS coordinates. Journalists mapped about 70,000 posts to the places they were filmed.</p>
+</div>
+<div class="fragment key-line">
+<p>“Assume that all data are potentially identifiable and all data are potentially sensitive.”</p>
+</div>
+<div class="source">
+<p>Source: Salganik (2018), section 6.6.2.</p>
+</div>
+</section>
+<section id="privacy" class="slide level2">
+<h2>Difficulty 3: privacy is about context</h2>
+<p><strong>Contextual integrity:</strong> privacy is “a right to appropriate flow of personal information.” Ask <strong>who</strong> is sharing <strong>what</strong>, with <strong>whom</strong>, under <strong>what norms</strong>.</p>
+<div class="fragment">
+<p><strong>Panagopoulos, 2007:</strong> before an election, letters told everyone in three towns that the names of <strong>voters</strong> (two towns) or <strong>nonvoters</strong> (one town) would be printed in the local paper.</p>
+<p>Voting records are public. Why does this feel wrong?</p>
+</div>
+<div class="fragment key-line">
+<p>“Researchers are rarely the intended audience” of what people post online. Public ≠ fair game.</p>
+</div>
+<div class="source">
+<p>Sources: Nissenbaum (2010), via Salganik (2018), section 6.6.3; franzke et al.&nbsp;(2020), section 6.3.</p>
+</div>
+</section>
+
+<section id="montana" class="slide level2">
+<h2>Case: the Montana mailer</h2>
+<p>October 2014: three political scientists mail <strong>102,780</strong> Montana voters a guide placing nonpartisan Supreme Court candidates on a liberal–conservative scale with Obama and Romney. It carries the <strong>Great Seal of Montana</strong>.</p>
+<div class="fragment">
+<p><strong>Reveal 1:</strong> Mailers were not random across the state: about 64,000 went to liberal-to-centrist voters, about 40,000 to conservative-to-centrist voters.</p>
+</div>
+<div class="fragment">
+<p><strong>Reveal 2:</strong> The IRB application differed substantially from what was sent. Stanford’s IRB never saw the study.</p>
+</div>
+<div class="fragment">
+<p><strong>Reveal 3:</strong> Similar mailers went to about 143,000 voters in California and 66,000 in New Hampshire.</p>
+</div>
+<div class="source">
+<p>Source: Salganik (2018), chapter 6 activities.</p>
+</div>
+</section>
+
+<section id="reddit-without" class="slide level2">
+<h2>Experimenting on communities: Reddit</h2>
+<div class="question-list">
+<p><strong>Fake votes, 2013.</strong> On a news-aggregation site, researchers working with the site randomly gave new comments an up-vote, a down-vote, or nothing. One fake up-vote made the next rating <strong>32%</strong> more likely to be positive and raised final scores <strong>25%</strong>.</p>
+<p><strong>Random votes on Reddit, 2016–17.</strong> Researchers randomly up- or down-voted <strong>93,019</strong> posts and <strong>128,316</strong> comments. Early up-votes raised final post scores about <strong>11%</strong>.</p>
+<p><strong>AI bots in r/ChangeMyView, 2024–25.</strong> University researchers posted AI-written arguments to test persuasion; some bots claimed identities they didn’t have. The community wasn’t told. The moderators objected publicly, and the researchers said they would not publish.</p>
+</div>
+<div class="fragment key-line">
+<p>Who is the subject when you manipulate a vote: the poster, the voters, or the whole community’s sense of what’s popular?</p>
+</div>
+<div class="source">
+<p>Sources: Muchnik, Aral, and Taylor (2013), <em>Science</em>; Glenski and Weninger (2017), <em>ACM TIST</em>; press coverage of the University of Zurich study (2025).</p>
+</div>
+</section>
+<section id="reddit-with" class="slide level2">
+<h2>Experimenting with communities</h2>
+<p>J. Nathan Matias’s CivilServant: experiments designed <strong>with</strong> subreddit moderators, results reported back to the community.</p>
+<div class="two-column">
+<div class="column">
+<h3 id="rscience-2016">r/science, 2016</h3>
+<p>Randomly post the community rules at the top of <strong>2,190</strong> discussions.</p>
+<p>First-time commenters participated <strong>70%</strong> more, and broke fewer rules.</p>
+</div><div class="column">
+<h3 id="rworldnews-201617">r/worldnews, 2016–17</h3>
+<p>On tabloid news links, randomly post a comment encouraging readers to <strong>fact-check</strong>.</p>
+<p>More fact-checking links, and the posts’ Reddit scores roughly <strong>halved</strong>. But before Reddit changed its algorithm mid-study, the same nudge <strong>raised</strong> scores.</p>
+</div></div>
+<div class="fragment key-line">
+<p>Same platform, similar interventions. What makes this more defensible than the votes and the bots?</p>
+</div>
+<div class="source">
+<p>Sources: Matias (2019), <em>PNAS</em>; Matias (2023), <em>Scientific Reports</em>; CivilServant reports (2017).</p>
+</div>
+</section>
+
+<section id="ai-pipeline" class="slide level2">
+<h2>AI in the research pipeline</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 46%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>AI as…</th>
+<th>Example</th>
+<th>Principle under strain</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Intervention</strong></td>
+<td>Bots posting persuasive arguments in a forum; AI-written news as experimental stimuli</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even">
+<td><strong>Instrument</strong></td>
+<td>Sending participants’ answers or scraped posts to a commercial model for coding</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="odd">
+<td><strong>Substitute</strong></td>
+<td>“Silicon samples”: a model answers the survey instead of people</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even">
+<td><strong>Contaminant</strong></td>
+<td>Paid participants quietly using a chatbot to do the task</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="odd">
+<td><strong>Dual use</strong></td>
+<td>Predicting sexual orientation from face photos</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="ai-pipeline-answers" class="slide level2">
+<h2>AI in the research pipeline: the principles</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 46%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>AI as…</th>
+<th>Example</th>
+<th>Principle under strain</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Intervention</strong></td>
+<td>Bots posting persuasive arguments in a forum; AI-written news as experimental stimuli</td>
+<td>Respect for persons (deception, consent)</td>
+</tr>
+<tr class="even">
+<td><strong>Instrument</strong></td>
+<td>Sending participants’ answers or scraped posts to a commercial model for coding</td>
+<td>Informational risk; contextual integrity</td>
+</tr>
+<tr class="odd">
+<td><strong>Substitute</strong></td>
+<td>“Silicon samples”: a model answers the survey instead of people</td>
+<td>Justice (whose views?); validity</td>
+</tr>
+<tr class="even">
+<td><strong>Contaminant</strong></td>
+<td>Paid participants quietly using a chatbot to do the task</td>
+<td>Validity; honesty of the data</td>
+</tr>
+<tr class="odd">
+<td><strong>Dual use</strong></td>
+<td>Predicting sexual orientation from face photos</td>
+<td>Beneficence: harm to people outside the study</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="source">
+<p>Sources: Gilardi, Alizadeh, and Kubli (2023), <em>PNAS</em>; Argyle et al.&nbsp;(2023) and Bisbee et al.&nbsp;(2024), <em>Political Analysis</em>; Veselovsky, Ribeiro, and West (2023); Wang and Kosinski (2018), <em>JPSP</em>.</p>
+</div>
+</section>
+<section id="ai-debate" class="slide level2">
+<h2>Three AI decisions</h2>
+<div class="question-list">
+<p><strong>1. Coding.</strong> You use a commercial AI model to code 50,000 scraped posts about mental health. It agrees with your trained coders more than crowdworkers do, at a fraction of the cost.</p>
+<p><strong>2. Stimuli.</strong> Your experiment shows participants news articles written by AI. You don’t tell them, because knowing might change how they read the articles.</p>
+<p><strong>3. Pilot.</strong> Instead of piloting your survey on people, you run it on 5,000 AI-simulated respondents matched to census demographics, and use the results to pick your hypotheses.</p>
+</div>
+<div class="fragment key-line">
+<p>For each: approve, approve with conditions, or reject? What would you have to disclose in the paper?</p>
+</div>
+</section>
+<section id="part-meta" class="slide level2 section-title">
+<h2>Part 1b · The platform as laboratory</h2>
+<p><span class="kicker">Facebook and Meta, 2010–2024</span></p>
+<blockquote>
+<p>“It was independence by permission from Meta.” — Michael W. Wagner, independent rapporteur, 2023</p>
+</blockquote>
+</section>
+<section id="meta-2010" class="slide level2">
+<h2>2010: 61 million voters</h2>
+<p><strong>Election Day 2010:</strong> Facebook users saw one of three things at the top of their feed.</p>
+<div class="triad">
+<div class="triad-item">
+<p>Social message</p>
+<p>“I Voted” button, polling-place link, and <strong>faces of friends</strong> who voted</p>
+</div>
+<div class="triad-item">
+<p>Informational</p>
+<p>The same, without the faces</p>
+</div>
+<div class="triad-item">
+<p>Nothing</p>
+<p>Control group</p>
+</div>
+</div>
+<div class="fragment key-line">
+<p>Estimated about <strong>340,000 additional votes</strong>, mostly through close friends. Now imagine the message shown only to one candidate’s likely supporters.</p>
+</div>
+<div class="source">
+<p>Sources: Bond et al.&nbsp;(2012), <em>Nature</em>; Zittrain (2014), “Facebook Could Decide an Election Without Anyone Ever Finding Out.”</p>
+</div>
+</section>
+<section id="meta-ca" class="slide level2">
+<h2>2014–2018: an academic app becomes a data pipeline</h2>
+<ul>
+<li>A Cambridge psychology lecturer repurposed his academic Facebook app to collect data for <strong>Cambridge Analytica</strong>.</li>
+<li>About <strong>270,000</strong> people took a paid personality quiz. Facebook’s rules then let apps collect their <strong>friends’</strong> data too.</li>
+<li>Estimates of people affected: <strong>50–65 million</strong> (FTC) to <strong>up to 87 million</strong> (Facebook).</li>
+<li><strong>Why it was a scandal:</strong> the firm worked for the 2016 Trump campaign and was reported to use the data to build <strong>personality profiles</strong> of voters and target them with <strong>political ads tailored to their personality</strong>. None of those people had agreed to that.</li>
+</ul>
+<div class="fragment key-line">
+<p>Whether personality-targeted ads actually work is disputed. Facebook’s response was the same either way: shut down most researcher access to its data.</p>
+</div>
+<div class="source">
+<p>Sources: FTC complaint against Kogan and Nix (2019); Facebook (April 4, 2018); Matz et al.&nbsp;(2017) and Sharp et al.&nbsp;(2018), <em>PNAS</em>; <em>Nature</em> (2018), “The scant science behind Cambridge Analytica’s controversial marketing techniques.”</p>
+</div>
+</section>
+<section id="meta-ss1" class="slide level2">
+<h2>2018–2021: Social Science One</h2>
+<div class="two-column">
+<div class="column">
+<h3 id="the-model">The model</h3>
+<ul>
+<li>Facebook provides data; pays nothing; doesn’t approve publications</li>
+<li>Seven foundations fund research; outside peer review picks projects</li>
+<li>Privacy protected by <strong>differential privacy</strong></li>
+</ul>
+</div><div class="column">
+<h3 id="what-happened">What happened</h3>
+<ul>
+<li>Data delayed for over a year; funders began pulling out in 2019</li>
+<li>2020: a dataset of about <strong>38 million</strong> URLs, with added noise</li>
+<li>2021: researchers discovered it left out about <strong>half</strong> of US users</li>
+</ul>
+</div></div>
+<div class="fragment key-line">
+<p>The researchers could not check the data. An outside researcher found the error by comparing it to a separate Facebook report.</p>
+</div>
+<div class="source">
+<p>Sources: King and Persily (2020), <em>PS</em>; Social Science One statements (2019, 2020); <em>New York Times</em> (September 2021).</p>
+</div>
+</section>
+<section id="meta-2020-design" class="slide level2">
+<h2>2020: the US Facebook and Instagram Election Study</h2>
+<ul>
+<li><strong>17 outside academics</strong> led by Talia Stroud and Joshua Tucker, working with Meta researchers</li>
+<li>Consenting users randomly assigned to changed feeds for <strong>about three months</strong> around the election</li>
+<li>Designs <strong>preregistered</strong>; academics <strong>not paid</strong> by Meta; academic leads had <strong>final say</strong> on papers</li>
+<li>Academics <strong>never had access to the raw data</strong></li>
+</ul>
+<div class="fragment">
+<table class="caption-top">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 62%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Experiment</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chronological feed</td>
+<td>Replace the ranking algorithm with time order</td>
+</tr>
+<tr class="even">
+<td>No reshares</td>
+<td>Remove reshared posts</td>
+</tr>
+<tr class="odd">
+<td>Fewer like-minded sources</td>
+<td>Cut like-minded content by about a third</td>
+</tr>
+<tr class="even">
+<td>Deactivation</td>
+<td>Pay users to deactivate for six weeks</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="source">
+<p>Sources: Guess et al.&nbsp;(2023a, 2023b), <em>Science</em>; Nyhan et al.&nbsp;(2023), <em>Nature</em>; Allcott et al.&nbsp;(2024), <em>PNAS</em>.</p>
+</div>
+</section>
+<section id="meta-2020-results" class="slide level2">
+<h2>What they found</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 42%">
+<col style="width: 31%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Change</th>
+<th>Effect on what people saw</th>
+<th>Effect on polarization and attitudes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chronological feed</td>
+<td>Less time on platform; <strong>more</strong> political and untrustworthy content</td>
+<td>No detectable effect</td>
+</tr>
+<tr class="even">
+<td>No reshares</td>
+<td>Less political news; <strong>lower news knowledge</strong></td>
+<td>No detectable effect</td>
+</tr>
+<tr class="odd">
+<td>Fewer like-minded sources</td>
+<td>Like-minded share fell by about a third</td>
+<td>No detectable effect</td>
+</tr>
+<tr class="even">
+<td>Deactivation</td>
+<td>Less online political participation</td>
+<td>Close to zero</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="fragment key-line">
+<p>Large changes in <strong>exposure</strong>, little detectable change in <strong>attitudes</strong>, over three months. What does that tell us, and what doesn’t it?</p>
+</div>
+<div class="source">
+<p>Sources: Guess et al.&nbsp;(2023a, 2023b); Nyhan et al.&nbsp;(2023); Allcott et al.&nbsp;(2024); González-Bailón et al.&nbsp;(2023), <em>Science</em>.</p>
+</div>
+</section>
+<section id="meta-independence" class="slide level2">
+<h2>“Independence by permission”</h2>
+<div class="two-column">
+<div class="column">
+<h3 id="wagner-the-rapporteur">Wagner, the rapporteur</h3>
+<ul>
+<li>The work is “trustworthy” and “rigorous”</li>
+<li>But “Meta set the agenda”</li>
+<li>“The project is not a model for future industry–academy collaborations”</li>
+</ul>
+</div><div class="column">
+<h3 id="metas-framing">Meta’s framing</h3>
+<p>“There is little evidence that key features of Meta’s platforms alone cause harmful ‘affective’ polarization.”</p>
+<p><em>Science</em>’s cover: <strong>“Wired to Split.”</strong></p>
+</div></div>
+<div class="fragment key-line">
+<p>The academics controlled the papers. They did not control the press release, the platform, or which questions were possible.</p>
+</div>
+<div class="source">
+<p>Sources: Wagner (2023), <em>Science</em>; Clegg (2023), Meta newsroom.</p>
+</div>
+</section>
+<section id="meta-break-glass" class="slide level2">
+<h2>The control group changed during the study</h2>
+<ul>
+<li>Around the 2020 election, Meta turned on <strong>63 “break-glass” measures</strong> to reduce untrustworthy content, in the <strong>normal algorithmic feed</strong>, the control condition.</li>
+<li>The chronological-feed paper didn’t report them.</li>
+<li>Bagchi and colleagues (2024): views of untrustworthy news fell about <strong>24%</strong> in that period, so part of the reported difference may reflect the temporary changes.</li>
+</ul>
+<div class="fragment key-line">
+<p>The original authors: the impact is “uncertain and unsettled.” <em>Science</em> published the critique and an editorial, not a correction.</p>
+</div>
+<div class="source">
+<p>Sources: Bagchi et al.&nbsp;(2024), <em>Science</em> eLetter; Thorp and Vinson (2024), <em>Science</em> editorial.</p>
+</div>
+</section>
+
+<section id="meta-debate" class="slide level2">
+<h2>Should you partner with a platform?</h2>
+<div class="two-column">
+<div class="column">
+<h3 id="the-case-for-partnering">The case for partnering</h3>
+<p>Without the company, nobody can study what matters: the algorithm, the feed, the real users. Imperfect access beats none.</p>
+</div><div class="column">
+<h3 id="the-case-against">The case against</h3>
+<p>The company sets the agenda, holds the data, and spins the results. Partnership lends academic credibility to corporate interests.</p>
+</div></div>
+<div class="fragment key-line">
+<p>What <strong>five conditions</strong> would a partnership have to meet for you to join?</p>
+</div>
+</section>
+<section id="revote" class="slide level2">
+<h2>Back to the four studies</h2>
+<div class="question-list">
+<p><strong>A.</strong> Facebook’s Emotional Contagion experiment (2012)</p>
+<p><strong>B.</strong> Professors emailed by fake prospective PhD students (Milkman, Akinola, and Chugh)</p>
+<p><strong>C.</strong> The Parler archive after January 6 (2021)</p>
+<p><strong>D.</strong> The Montana mailer (2014)</p>
+</div>
+<div class="fragment key-line">
+<p>Has your view of any of them changed? Which principle or framework moved you?</p>
+</div>
+</section>
+<section id="part-replication" class="slide level2 section-title">
+<h2>Part 2 · Can we believe what gets published?</h2>
+<p><span class="kicker">Part 2 of 2 · Replication and reproducibility</span></p>
+<blockquote>
+<p>“Published and true are not synonyms.” — Nosek, Spies, and Motyl</p>
+</blockquote>
+</section>
+
+
+<section id="how-bad" class="slide level2">
+<h2>How bad is it?</h2>
+<div class="small-table">
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 43%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Project</th>
+<th>What was tried</th>
+<th>Replicated</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Psychology, three top journals (2015)</td>
+<td>100 studies</td>
+<td><strong>39%</strong></td>
+</tr>
+<tr class="even">
+<td>Social science in <em>Nature</em> and <em>Science</em> (2018)</td>
+<td>21 studies</td>
+<td><strong>62%</strong></td>
+</tr>
+<tr class="odd">
+<td>Lab experiments in economics (2016)</td>
+<td>18 studies</td>
+<td><strong>61%</strong></td>
+</tr>
+<tr class="even">
+<td>Landmark cancer biology (Amgen, 2012)</td>
+<td>53 studies</td>
+<td><strong>11%</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="fragment key-line">
+<p>“Almost all” the replications that did succeed found <strong>smaller</strong> effects than the originals.</p>
+</div>
+<div class="source">
+<p>Source: Ritchie (2020), ch.&nbsp;2. Replication criteria differ across projects, so the rates are not directly comparable.</p>
+</div>
+</section>
+<section id="standard-error" class="slide level2">
+<h2>Why small studies mislead</h2>
+
+<img data-src="assets/standard-errors.svg" style="width:96.0%" alt="Three rows of 300 simulated study estimates each, all averaging the true effect of 0.2 (navy bars). With 20 per group the estimates spread widely (SE about 0.32) and only those beyond plus or minus 0.62 are significant; with 100 per group the spread is tighter (SE about 0.14, cutoff 0.28); with 400 per group the estimates cluster near 0.2 (SE about 0.07, cutoff 0.14). Significant estimates are red." class="r-stretch"><p>Same true effect (0.2), 300 studies per row. <strong>Standard error</strong> = how much an estimate bounces around; it shrinks with <strong>√n</strong>.</p>
+<p><strong>Dashed lines</strong> = “significant” cutoff, about 2 standard errors from zero. Share in red = <strong>power</strong>. At 20 per group, only estimates <strong>3× the truth</strong> clear the bar.</p>
+</section>
+
+<section id="p-value" class="slide level2">
+<h2>What a p-value is, and what it is not</h2>
+<p><strong>p-value:</strong> if there were <strong>no effect</strong>, how often would we see data at least this extreme?</p>
+<div class="fragment">
+<div class="two-column">
+<div class="column">
+<h3 id="it-is-not">It is not</h3>
+<ul>
+<li>the probability the hypothesis is true</li>
+<li>the probability the result is a fluke</li>
+<li>a measure of how big or important the effect is</li>
+</ul>
+</div><div class="column">
+<h3 id="why-.05">Why .05?</h3>
+<ul>
+<li>Fisher’s convenient rule of thumb in the 1920s</li>
+<li>“Significant” meant <em>signifying</em>, not <em>important</em></li>
+<li>Particle physics demands about p &lt; .0000003</li>
+</ul>
+</div></div>
+</div>
+<div class="fragment key-line">
+<p>The cutoff is a convention. Careers now depend on which side of it a number lands.</p>
+</div>
+<div class="source">
+<p>Source: Ritchie (2020), ch.&nbsp;4.</p>
+</div>
+</section>
+
+<section id="ideas-base-rate" class="slide level2">
+<h2>Not every idea is equally likely to be true</h2>
+<p>Imagine a field tests <strong>1,000 ideas</strong>. <strong>10%</strong> are true. Power is <strong>35%</strong>. α = .05.</p>
+<div class="fragment">
+<div class="small-table">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th></th>
+<th>True ideas (100)</th>
+<th>False ideas (900)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Significant result</td>
+<td>35</td>
+<td>45</td>
+</tr>
+<tr class="even">
+<td>Not significant</td>
+<td>65</td>
+<td>855</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fragment key-line">
+<p>Of the 80 significant results, only <strong>35</strong> are true: <strong>44%</strong>. Surprising ideas have low base rates, so their significant results are even less trustworthy.</p>
+</div>
+<div class="source">
+<p>Logic from Ioannidis (2005), “Why Most Published Research Findings Are False,” discussed in Ritchie (2020), ch.&nbsp;2. Numbers are illustrative.</p>
+</div>
+</section>
+<section id="incentives" class="slide level2">
+<h2>Why would careful people produce unreliable science?</h2>
+<ul>
+<li>Positive results in the literature: <strong>70%</strong> (space science) to <strong>91.5%</strong> (psychology/psychiatry)</li>
+<li>Journals reward novelty: “a lot of holes in the ground but no buildings”</li>
+<li>Careers count papers, journal prestige, grants</li>
+<li>Replications and null results are hard to publish, and earn little credit</li>
+</ul>
+<div class="fragment key-line">
+<p>Nobody needs to cheat. A system that selects on results will <strong>evolve</strong> unreliable findings.</p>
+</div>
+<div class="source">
+<p>Sources: Ritchie (2020), chs.&nbsp;4 and 8; Fanelli (2010); Leyser quoted in Ritchie; Smaldino and McElreath (2016), “The Natural Selection of Bad Science.”</p>
+</div>
+</section>
+<section id="franco" class="slide level2">
+<h2>The file drawer, in one survey program</h2>
+<p>Studies run through TESS, the NSF survey-experiment program, 2002–2012:</p>
+<div class="small-table">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Results were…</th>
+<th>Strong</th>
+<th>Mixed</th>
+<th>Null</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Share of completed studies</td>
+<td>41%</td>
+<td>37%</td>
+<td>22%</td>
+</tr>
+<tr class="even">
+<td>Share of published articles</td>
+<td>53%</td>
+<td>37%</td>
+<td>9%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="fragment key-line">
+<p><strong>65%</strong> of null studies were never even written up.</p>
+</div>
+<div class="source">
+<p>Source: Franco, Malhotra, and Simonovits (2014), <em>Science</em>, as reported in Ritchie (2020), ch.&nbsp;4.</p>
+</div>
+</section>
+<section id="file-drawer-sim" class="slide level2">
+<h2>Simulate a field with a file drawer</h2>
+
+<img data-src="assets/file-drawer.svg" style="width:92.0%" alt="Histogram of 2,000 simulated study estimates with true effect d = 0.2; only the 8 percent that reached p < .05 are published, and their average is about 0.79" class="r-stretch"><p>2,000 studies, 20 people per group, true effect d = 0.2. Publish only p &lt; .05.</p>
+</section>
+
+<section id="funnel-question" class="slide level2">
+<h2>How would you spot a file drawer?</h2>
+<p>Each study gives an <strong>estimate</strong> and a <strong>standard error</strong>. Big studies have small standard errors.</p>
+<div class="fragment">
+<p>If every study were published, how should a plot of estimate against standard error look?</p>
+</div>
+</section>
+<section id="funnel" class="slide level2">
+<h2>Funnel plots: learning from what is missing</h2>
+
+<img data-src="assets/funnel-pair.svg" style="width:96.0%" alt="Two funnel plots of 80 simulated studies with true effect 0.2. Left: all studies form a symmetric funnel. Right: only 19 published studies remain, all on the right side among small studies, and the meta-analytic average shifts to 0.33" class="r-stretch"><div class="fragment key-line">
+<p>A meta-analysis of the published studies finds <strong>0.33</strong>. The truth is <strong>0.20</strong>.</p>
+</div>
+</section>
+<section id="p-hacking" class="slide level2">
+<h2>How to get p &lt; .05 when nothing is there</h2>
+
+<img data-src="assets/p-hacking.svg" style="width:88.0%" alt="Bar chart from Simmons, Nelson, and Simonsohn 2011: each flexible choice raises the false-positive rate above 5 percent, and combining four choices yields 60.7 percent" class="r-stretch"><div class="source">
+<p>Source: Simmons, Nelson, and Simonsohn (2011), <em>Psychological Science</em>, Table 1. 20 observations per cell.</p>
+</div>
+</section>
+
+<section id="is-it-hacking" class="slide level2">
+<h2>Is this p-hacking?</h2>
+<p>For each: <strong>fine</strong>, <strong>fine if disclosed</strong>, or <strong>not OK</strong>?</p>
+<div class="question-list">
+<p><strong>1.</strong> You drop three participants who failed the attention check, as planned.</p>
+<p><strong>2.</strong> You drop three participants who failed an attention check you added after seeing the results.</p>
+<p><strong>3.</strong> Your preregistered outcome is null, so you lead the paper with a secondary outcome that worked.</p>
+<p><strong>4.</strong> You stop collecting at 200 because the effect is already significant, though you planned 300.</p>
+<p><strong>5.</strong> You notice an interaction you didn’t predict and write the introduction around it.</p>
+<p><strong>6.</strong> You try four reasonable model specifications and report all four.</p>
+</div>
+</section>
+<section id="p-curve" class="slide level2">
+<h2>The fingerprints of p-hacking: p-curves</h2>
+
+<img data-src="assets/p-curve.svg" style="width:96.0%" alt="Three p-curves from simulations: a real effect produces many very small p-values; no effect gives a flat distribution; no effect with optional stopping piles up just below .05" class="r-stretch"><div class="fragment key-line">
+<p>Ritchie: published p-values show a <strong>bump just below .05</strong>.</p>
+</div>
+</section>
+<section id="star-wars" class="slide level2">
+<h2>Real data: a bump right at 1.96</h2>
+<div class="two-column">
+<div class="column">
+<p><img data-src="assets/brodeur-z-distribution.png" style="max-height:420px; width:auto;" alt="Histogram of about 50,000 z-statistics from top economics journals, 2005 to 2011. Density dips between about 1 and 1.6 and rises to a second peak just above 1.96, the p = .05 cutoff, then declines."></p>
+</div><div class="column">
+<p>About <strong>50,000</strong> test statistics published in three top economics journals, 2005–2011.</p>
+<p>If nothing were going on, the curve would fall smoothly as z grows.</p>
+<div class="fragment">
+<p>Instead: a <strong>dip</strong> just below 1.96 and a <strong>hump</strong> just above it. Results that “almost” made it are missing; results that “just” made it are too common.</p>
+</div>
+</div></div>
+<div class="fragment key-line">
+<p>The authors estimate that <strong>10–20%</strong> of marginally significant results were pushed over the line.</p>
+</div>
+<div class="source">
+<p>Source: Brodeur, Lé, Sangnier, and Zylberberg (2016), “Star Wars: The Empirics Strike Back,” <em>American Economic Journal: Applied Economics</em>.</p>
+</div>
+</section>
+<section id="de-vries" class="slide level2">
+<h2>One cascade, four biases</h2>
+<p>105 antidepressant trials registered with the FDA: <strong>53 positive, 52 negative</strong>.</p>
+<div class="triad">
+<div class="triad-item">
+<p>Publication bias</p>
+<p>98% of positive trials published vs.&nbsp;<strong>48%</strong> of negative</p>
+</div>
+<div class="triad-item">
+<p>Outcome switching and spin</p>
+<p>10 negative trials reported as positive; 10 more spun</p>
+</div>
+<div class="triad-item">
+<p>Citation bias</p>
+<p>Positive trials cited about <strong>3×</strong> as often</p>
+</div>
+</div>
+<div class="fragment key-line">
+<p>After the cascade, only <strong>5</strong> clearly negative trials were visible, ten times fewer than existed.</p>
+</div>
+<div class="source">
+<p>Source: de Vries et al.&nbsp;(2018), <em>Psychological Medicine</em>, as reported in Ritchie (2020), ch.&nbsp;8.</p>
+</div>
+</section>
+<section id="reforms" class="slide level2">
+<h2>Ideas for fixing it</h2>
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 34%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Reform</th>
+<th>What it blocks</th>
+<th>Caveat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Preregistration</strong></td>
+<td>HARKing, outcome switching</td>
+<td>Many registrations are vague or ignored</td>
+</tr>
+<tr class="even">
+<td><strong>Registered reports</strong></td>
+<td>File drawer, p-hacking</td>
+<td>Slow; not for every question</td>
+</tr>
+<tr class="odd">
+<td><strong>Open data and code</strong></td>
+<td>Errors, irreproducibility</td>
+<td>Privacy; ethics of sharing</td>
+</tr>
+<tr class="even">
+<td><strong>Multiverse analysis</strong></td>
+<td>Forking paths</td>
+<td>Still requires judgment about which paths</td>
+</tr>
+<tr class="odd">
+<td><strong>Bigger samples, consortia</strong></td>
+<td>Low power, winner’s curse</td>
+<td>Costly; fewer, bigger studies</td>
+</tr>
+<tr class="even">
+<td><strong>Stricter threshold (p &lt; .005)</strong></td>
+<td>False positives</td>
+<td>Needs much larger samples</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="source">
+<p>Source: Ritchie (2020), ch.&nbsp;8.</p>
+</div>
+</section>
+
+<section id="close" class="slide level2">
+<h2>Ethics and credibility are the same problem</h2>
+<div class="two-column">
+<div class="column">
+<h3 id="from-part-1">From Part 1</h3>
+<ul>
+<li>People bear risks for research</li>
+<li>Consent assumes the research is worth doing</li>
+<li>Data access shapes what we can learn</li>
+</ul>
+</div><div class="column">
+<h3 id="from-part-2">From Part 2</h3>
+<ul>
+<li>Underpowered studies waste that risk</li>
+<li>Selective reporting misleads the public</li>
+<li>Closed data blocks verification</li>
+</ul>
+</div></div>
+<div class="fragment key-line">
+<p>A study that can’t be believed can’t justify the risks it imposed.</p>
+</div>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>COMM 5220 • Week 13</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="index_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="index_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="index_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="index_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="index_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="index_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="index_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  <script src="index_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="index_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="index_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': true,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 8.0e-2,
+
+        math: {
+          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+    window.document.addEventListener("DOMContentLoaded", function (event) {
+      const toggleBodyColorMode = (bsSheetEl) => {
+        const mode = bsSheetEl.getAttribute("data-mode");
+        const bodyEl = window.document.querySelector("body");
+        if (mode === "dark") {
+          bodyEl.classList.add("quarto-dark");
+          bodyEl.classList.remove("quarto-light");
+        } else {
+          bodyEl.classList.add("quarto-light");
+          bodyEl.classList.remove("quarto-dark");
+        }
+      }
+      const toggleBodyColorPrimary = () => {
+        const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+        if (bsSheetEl) {
+          toggleBodyColorMode(bsSheetEl);
+        }
+      }
+      toggleBodyColorPrimary();  
+      const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+      tabsets.forEach(function(tabset) {
+        const tabby = new Tabby('#' + tabset.id);
+      });
+      const isCodeAnnotation = (el) => {
+        for (const clz of el.classList) {
+          if (clz.startsWith('code-annotation-')) {                     
+            return true;
+          }
+        }
+        return false;
+      }
+      const onCopySuccess = function(e) {
+        // button target
+        const button = e.trigger;
+        // don't keep focus
+        button.blur();
+        // flash "checked"
+        button.classList.add('code-copy-button-checked');
+        var currentTitle = button.getAttribute("title");
+        button.setAttribute("title", "Copied!");
+        let tooltip;
+        if (window.bootstrap) {
+          button.setAttribute("data-bs-toggle", "tooltip");
+          button.setAttribute("data-bs-placement", "left");
+          button.setAttribute("data-bs-title", "Copied!");
+          tooltip = new bootstrap.Tooltip(button, 
+            { trigger: "manual", 
+              customClass: "code-copy-button-tooltip",
+              offset: [0, -8]});
+          tooltip.show();    
+        }
+        setTimeout(function() {
+          if (tooltip) {
+            tooltip.hide();
+            button.removeAttribute("data-bs-title");
+            button.removeAttribute("data-bs-toggle");
+            button.removeAttribute("data-bs-placement");
+          }
+          button.setAttribute("title", currentTitle);
+          button.classList.remove('code-copy-button-checked');
+        }, 1000);
+        // clear code selection
+        e.clearSelection();
+      }
+      const getTextToCopy = function(trigger) {
+          const codeEl = trigger.previousElementSibling.cloneNode(true);
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+      }
+      const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+        text: getTextToCopy
+      });
+      clipboard.on('success', onCopySuccess);
+      if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+        // For code content inside modals, clipBoardJS needs to be initialized with a container option
+        // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+        const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+          text: getTextToCopy,
+          container: window.document.getElementById('quarto-embedded-source-code-modal')
+        });
+        clipboardModal.on('success', onCopySuccess);
+      }
+        var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+        var mailtoRegex = new RegExp(/^mailto:/);
+          var filterRegex = new RegExp('/' + window.location.host + '/');
+        var isInternal = (href) => {
+            return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+        }
+        // Inspect non-navigation links and adorn them if external
+     	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+        for (var i=0; i<links.length; i++) {
+          const link = links[i];
+          if (!isInternal(link.href)) {
+            // undo the damage that might have been done by quarto-nav.js in the case of
+            // links that we want to consider external
+            if (link.dataset.originalHref !== undefined) {
+              link.href = link.dataset.originalHref;
+            }
+          }
+        }
+      function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+        const config = {
+          allowHTML: true,
+          maxWidth: 500,
+          delay: 100,
+          arrow: false,
+          appendTo: function(el) {
+              return el.closest('section.slide') || el.parentElement;
+          },
+          interactive: true,
+          interactiveBorder: 10,
+          theme: 'light-border',
+          placement: 'bottom-start',
+        };
+        if (contentFn) {
+          config.content = contentFn;
+        }
+        if (onTriggerFn) {
+          config.onTrigger = onTriggerFn;
+        }
+        if (onUntriggerFn) {
+          config.onUntrigger = onUntriggerFn;
+        }
+          config['offset'] = [0,0];
+          config['maxWidth'] = 700;
+        window.tippy(el, config); 
+      }
+      const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+      for (var i=0; i<noterefs.length; i++) {
+        const ref = noterefs[i];
+        tippyHover(ref, function() {
+          // use id or data attribute instead here
+          let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+          try { href = new URL(href).hash; } catch {}
+          const id = href.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note) {
+            return note.innerHTML;
+          } else {
+            return "";
+          }
+        });
+      }
+      const findCites = (el) => {
+        const parentEl = el.parentElement;
+        if (parentEl) {
+          const cites = parentEl.dataset.cites;
+          if (cites) {
+            return {
+              el,
+              cites: cites.split(' ')
+            };
+          } else {
+            return findCites(el.parentElement)
+          }
+        } else {
+          return undefined;
+        }
+      };
+      var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+      for (var i=0; i<bibliorefs.length; i++) {
+        const ref = bibliorefs[i];
+        const citeInfo = findCites(ref);
+        if (citeInfo) {
+          tippyHover(citeInfo.el, function() {
+            var popup = window.document.createElement('div');
+            citeInfo.cites.forEach(function(cite) {
+              var citeDiv = window.document.createElement('div');
+              citeDiv.classList.add('hanging-indent');
+              citeDiv.classList.add('csl-entry');
+              var biblioDiv = window.document.getElementById('ref-' + cite);
+              if (biblioDiv) {
+                citeDiv.innerHTML = biblioDiv.innerHTML;
+              }
+              popup.appendChild(citeDiv);
+            });
+            return popup.innerHTML;
+          });
+        }
+      }
+    });
+    </script>
+    
+
+</body></html>

@@ -8,6 +8,16 @@ format:
     link-external-newwindow: true
 ---
 
+## Week 13
+
+### Research Ethics and Research Credibility
+
+Ethics in the digital era with Salganik's *Bit by Bit* and the AoIR guidelines, debate cases from emotional contagion to Meta's 2020 election studies, then replication and reproducibility with Ritchie's *Science Fictions*: p-values, incentives, the file drawer, funnel plots, p-hacking, and reforms.
+
+[Student slides — no speaker notes](week-13/student.html){.btn .btn-primary role="button"}
+
+[Plain presentation — notes in Speaker View](week-13/presenter.html) · [Slides with visible notes](week-13/with-notes.html) · [Instructor discussion notes](week-13/instructor-notes.html)
+
 ## Week 12
 
 ### Mechanisms, Moderators, and Natural Experiments
