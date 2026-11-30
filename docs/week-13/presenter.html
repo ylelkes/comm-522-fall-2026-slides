@@ -2251,13 +2251,107 @@ COMM 5220 • Week 13
 </ul>
 <p><strong>Teaching detail</strong></p>
 <ul>
-<li><p>Numbers behind the figure, if students want the table: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The hidden backup slides “What ‘statistically significant’ means,” “What is statistical power?”, and “Small studies make the curse worse” go deeper if you have time.</p></li>
+<li><p>Numbers behind the figure: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The same numbers appear as a table on the next slide. The hidden backup slides “What is statistical power?” and “Small studies make the curse worse” go deeper if you have time.</p></li>
 <li><p>Misreadings to head off: “not significant” does not mean “no effect” (in the top row, the effect is real in every study and about 92 percent are not significant); “significant” does not mean “important” (with huge samples, tiny effects are significant, as in Emotional Contagion); and power is not the probability that your hypothesis is true.</p></li>
 <li><p>Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.</p></li>
 <li><p>Students often ask why the cutoff is measured from zero rather than from the true effect. Answer: significance tests compare an estimate to the null of no effect, because the truth is unknown. The dots are the sampling distribution around the truth; the cutoff is set by where estimates would fall if the effect were zero. The simulated estimates in each row are re-centered so their average is exactly 0.2; without that, 300 random draws can average 0.17 or 0.23 by chance, which distracts from the point.</p></li>
 <li><p>The figure is a simulation in <code>make-figures.py</code> with a fixed seed. Each dot is one study’s estimated effect, drawn around a true d of 0.2 with standard error √(2/n).</p></li>
 <li><p>Standard error versus standard deviation is a common confusion. The standard deviation describes how much <em>people</em> vary. The standard error describes how much the <em>estimate</em> varies across repeated studies. More people doesn’t shrink the standard deviation, but it does shrink the standard error.</p></li>
 <li><p>This slide sets up the winner’s curse without naming it: in the top row, the only red dots are far above the truth.</p></li>
+</ul>
+<p><strong>Transition: </strong>next, What “statistically significant” means</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="significance" class="slide level2">
+<h2>What “statistically significant” means</h2>
+<p><strong>Significant at .05</strong> ≈ the estimate is more than about <strong>2 standard errors</strong> away from zero.</p>
+<blockquote>
+<p><strong>Power:</strong> if an effect is real, the chance a study of this size detects it (comes out significant).</p>
+</blockquote>
+<div class="fragment">
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Per group</th>
+<th>Standard error</th>
+<th>Significant only if beyond</th>
+<th><strong>Power</strong>: share significant (true effect 0.2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>20</td>
+<td>0.32</td>
+<td>±0.62</td>
+<td>about 8%</td>
+</tr>
+<tr class="even">
+<td>100</td>
+<td>0.14</td>
+<td>±0.28</td>
+<td>about 30%</td>
+</tr>
+<tr class="odd">
+<td>400</td>
+<td>0.07</td>
+<td>±0.14</td>
+<td>about 80%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fragment key-line">
+<p>With 20 per group, a study can’t be significant unless its estimate is <strong>three times</strong> the true effect. “Significant” small studies are, almost by definition, overestimates.</p>
+</div>
+<div class="source">
+<p>Shares from the 300 simulated studies per row on the previous slide.</p>
+</div>
+<aside class="notes">
+<p><strong>Timing:</strong> About 4 minutes, with three quick questions to the whole room. Make sure the “two standard errors” rule lands; the p-value slide leans on it, and so do the file-drawer and winner’s-curse slides later.</p>
+<p><strong>Script</strong></p>
+<p>So what does “statistically significant” actually mean?</p>
+<p>Here’s the working version. Take your estimate. Divide it by its standard error. If the result is bigger than about 2, in either direction, the result is significant at the .05 level. The exact cutoff is 1.96, but 2 is close enough to think with.</p>
+<p>The logic: if the true effect were zero, estimates would bounce around zero with that standard error. Landing more than two standard errors away from zero happens only about 5 percent of the time by chance. So when we see it, we say the result is unlikely to be pure noise. That’s what the dashed lines on the last slide mark: between them, we can’t rule out noise; beyond them, we call it significant.</p>
+<p>[Click to reveal the table.]</p>
+<p>Now put that rule together with the standard errors. With 20 per group, the standard error is 0.32, so an estimate has to be beyond plus or minus 0.62 to count as significant. With 100 per group, beyond 0.28. With 400, beyond 0.14.</p>
+<p>The last column is what happened in our 300 simulated studies per row, where the true effect really is 0.2. At 20 per group, only about 8 percent came out significant. At 100, about 30 percent. At 400, about four out of five.</p>
+<p>That last column has a name: <strong>power</strong>. Power is the chance that a study detects an effect that’s really there. Think of a metal detector on a beach: power is the chance it beeps when there really is a coin under the sand. It depends on three things: how big the effect is, how many people you have, and how strict the threshold is. The usual target is 80 percent. With 20 per group and a small effect, you have about 8 percent. You’d miss a real effect more than nine times out of ten. Keep the word; it comes back on the base-rate slide and the winner’s-curse slide.</p>
+<p>[Click to reveal the key line.]</p>
+<p>Here’s the punchline. The true effect is 0.2. With 20 per group, you can’t be significant unless your estimate is above 0.62, more than three times the truth. So every significant small study is a big overestimate, by construction. Nobody cheated. That’s just what the significance filter does to noisy estimates.</p>
+<p>Hold onto this. It’s why published effects shrink when people replicate them, and it’s the engine behind the file drawer we’ll see shortly.</p>
+<p><strong>Ask students</strong></p>
+<ul>
+<li>Opening question to the room: “A study with 20 per group reports a significant effect of d = 0.7. What’s your best guess about the true effect?” Smaller than 0.7, probably much smaller. The significance filter only lets through big estimates.</li>
+<li>Follow-up: “Does ‘not significant’ mean ‘no effect’?” No.&nbsp;In the top row, the true effect is 0.2 in every single study, and about 92 percent of them are not significant. Absence of evidence isn’t evidence of absence, especially in small studies.</li>
+<li>Follow-up: “Does ‘significant’ mean ‘important’?” No.&nbsp;With a big enough sample, a trivially small effect is significant. Significance is about distinguishing from zero, not about size.</li>
+<li>If the room is quiet, point at the 20-per-group row and ask: “What’s the smallest estimate that could get published here?”</li>
+<li>Close with: “In small studies, ‘significant’ and ‘overestimated’ travel together.”</li>
+</ul>
+<p><strong>Teaching detail</strong></p>
+<ul>
+<li>The rule “estimate divided by its standard error, compared with about 2” is the z-test. t-tests with small samples use a slightly larger cutoff, but the intuition is the same.</li>
+<li>The power values in the table (about 8%, 30%, 80%) come from 300 simulated studies per row. With many more simulations the values are about 10%, 29%, and 81% (the hidden backup slide “What is statistical power?” and the winner’s-curse figure use those). Both approximate the same quantity.</li>
+<li>Power misconceptions to head off: power is not the probability that your hypothesis is true, and “post hoc power” computed from your observed effect just restates the p-value. To compute power for a study, tools like G*Power or the <code>pwr</code> package in R work; the hard part is guessing the effect size honestly.</li>
+<li>Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.</li>
+<li>This slide gives students what they need for Ritchie’s point that replications find smaller effects than originals, and for the file-drawer simulation and winner’s-curse slides later.</li>
 </ul>
 <p><strong>Transition: </strong>next, What a p-value is, and what it is not</p>
 <style type="text/css">
@@ -2272,7 +2366,6 @@ COMM 5220 • Week 13
           display:block!important;
       }</style></aside>
 </section>
-
 <section id="p-value" class="slide level2">
 <h2>What a p-value is, and what it is not</h2>
 <p><strong>p-value:</strong> if there were <strong>no effect</strong>, how often would we see data at least this extreme?</p>

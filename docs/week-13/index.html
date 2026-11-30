@@ -1058,7 +1058,59 @@ COMM 5220 • Week 13
 <img data-src="assets/standard-errors.svg" style="width:96.0%" alt="Three rows of 300 simulated study estimates each, all averaging the true effect of 0.2 (navy bars). With 20 per group the estimates spread widely (SE about 0.32) and only those beyond plus or minus 0.62 are significant; with 100 per group the spread is tighter (SE about 0.14, cutoff 0.28); with 400 per group the estimates cluster near 0.2 (SE about 0.07, cutoff 0.14). Significant estimates are red." class="r-stretch"><p>Same true effect (0.2), 300 studies per row. <strong>Standard error</strong> = how much an estimate bounces around; it shrinks with <strong>√n</strong>.</p>
 <p><strong>Dashed lines</strong> = “significant” cutoff, about 2 standard errors from zero. Share in red = <strong>power</strong>. At 20 per group, only estimates <strong>3× the truth</strong> clear the bar.</p>
 </section>
-
+<section id="significance" class="slide level2">
+<h2>What “statistically significant” means</h2>
+<p><strong>Significant at .05</strong> ≈ the estimate is more than about <strong>2 standard errors</strong> away from zero.</p>
+<blockquote>
+<p><strong>Power:</strong> if an effect is real, the chance a study of this size detects it (comes out significant).</p>
+</blockquote>
+<div class="fragment">
+<div class="small-table">
+<table class="caption-top">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Per group</th>
+<th>Standard error</th>
+<th>Significant only if beyond</th>
+<th><strong>Power</strong>: share significant (true effect 0.2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>20</td>
+<td>0.32</td>
+<td>±0.62</td>
+<td>about 8%</td>
+</tr>
+<tr class="even">
+<td>100</td>
+<td>0.14</td>
+<td>±0.28</td>
+<td>about 30%</td>
+</tr>
+<tr class="odd">
+<td>400</td>
+<td>0.07</td>
+<td>±0.14</td>
+<td>about 80%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fragment key-line">
+<p>With 20 per group, a study can’t be significant unless its estimate is <strong>three times</strong> the true effect. “Significant” small studies are, almost by definition, overestimates.</p>
+</div>
+<div class="source">
+<p>Shares from the 300 simulated studies per row on the previous slide.</p>
+</div>
+</section>
 <section id="p-value" class="slide level2">
 <h2>What a p-value is, and what it is not</h2>
 <p><strong>p-value:</strong> if there were <strong>no effect</strong>, how often would we see data at least this extreme?</p>

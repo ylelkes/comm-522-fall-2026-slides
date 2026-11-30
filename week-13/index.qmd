@@ -2427,7 +2427,7 @@ One more term, and then we're done with definitions. The share of studies that c
 
 **Teaching detail**
 
-- Numbers behind the figure, if students want the table: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The hidden backup slides "What 'statistically significant' means," "What is statistical power?", and "Small studies make the curse worse" go deeper if you have time.
+- Numbers behind the figure: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The same numbers appear as a table on the next slide. The hidden backup slides "What is statistical power?" and "Small studies make the curse worse" go deeper if you have time.
 - Misreadings to head off: "not significant" does not mean "no effect" (in the top row, the effect is real in every study and about 92 percent are not significant); "significant" does not mean "important" (with huge samples, tiny effects are significant, as in Emotional Contagion); and power is not the probability that your hypothesis is true.
 - Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.
 
@@ -2437,7 +2437,7 @@ One more term, and then we're done with definitions. The share of studies that c
 -   This slide sets up the winner's curse without naming it: in the top row, the only red dots are far above the truth.
 :::
 
-## What "statistically significant" means {#significance visibility="hidden"}
+## What "statistically significant" means {#significance}
 
 **Significant at .05** ≈ the estimate is more than about **2 standard errors** away from zero.
 

@@ -1272,7 +1272,7 @@ One more term, and then we're done with definitions. The share of studies that c
 
 **Teaching detail**
 
-- Numbers behind the figure, if students want the table: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The hidden backup slides "What 'statistically significant' means," "What is statistical power?", and "Small studies make the curse worse" go deeper if you have time.
+- Numbers behind the figure: standard errors 0.32, 0.14, 0.07; significance cutoffs ±0.62, ±0.28, ±0.14; share significant (power) about 8%, 30%, 80% for 20, 100, 400 per group. With many more simulations, power is about 10%, 29%, and 81%. The same numbers appear as a table on the next slide. The hidden backup slides "What is statistical power?" and "Small studies make the curse worse" go deeper if you have time.
 - Misreadings to head off: "not significant" does not mean "no effect" (in the top row, the effect is real in every study and about 92 percent are not significant); "significant" does not mean "important" (with huge samples, tiny effects are significant, as in Emotional Contagion); and power is not the probability that your hypothesis is true.
 - Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.
 
@@ -1281,7 +1281,49 @@ One more term, and then we're done with definitions. The share of studies that c
 -   Standard error versus standard deviation is a common confusion. The standard deviation describes how much *people* vary. The standard error describes how much the *estimate* varies across repeated studies. More people doesn't shrink the standard deviation, but it does shrink the standard error.
 -   This slide sets up the winner's curse without naming it: in the top row, the only red dots are far above the truth.
 
-### Slide 33: What a p-value is, and what it is not
+### Slide 33: What "statistically significant" means
+
+**Timing:** About 4 minutes, with three quick questions to the whole room. Make sure the "two standard errors" rule lands; the p-value slide leans on it, and so do the file-drawer and winner's-curse slides later.
+
+**Script**
+
+So what does "statistically significant" actually mean?
+
+Here's the working version. Take your estimate. Divide it by its standard error. If the result is bigger than about 2, in either direction, the result is significant at the .05 level. The exact cutoff is 1.96, but 2 is close enough to think with.
+
+The logic: if the true effect were zero, estimates would bounce around zero with that standard error. Landing more than two standard errors away from zero happens only about 5 percent of the time by chance. So when we see it, we say the result is unlikely to be pure noise. That's what the dashed lines on the last slide mark: between them, we can't rule out noise; beyond them, we call it significant.
+
+\[Click to reveal the table.\]
+
+Now put that rule together with the standard errors. With 20 per group, the standard error is 0.32, so an estimate has to be beyond plus or minus 0.62 to count as significant. With 100 per group, beyond 0.28. With 400, beyond 0.14.
+
+The last column is what happened in our 300 simulated studies per row, where the true effect really is 0.2. At 20 per group, only about 8 percent came out significant. At 100, about 30 percent. At 400, about four out of five.
+
+That last column has a name: **power**. Power is the chance that a study detects an effect that's really there. Think of a metal detector on a beach: power is the chance it beeps when there really is a coin under the sand. It depends on three things: how big the effect is, how many people you have, and how strict the threshold is. The usual target is 80 percent. With 20 per group and a small effect, you have about 8 percent. You'd miss a real effect more than nine times out of ten. Keep the word; it comes back on the base-rate slide and the winner's-curse slide.
+
+\[Click to reveal the key line.\]
+
+Here's the punchline. The true effect is 0.2. With 20 per group, you can't be significant unless your estimate is above 0.62, more than three times the truth. So every significant small study is a big overestimate, by construction. Nobody cheated. That's just what the significance filter does to noisy estimates.
+
+Hold onto this. It's why published effects shrink when people replicate them, and it's the engine behind the file drawer we'll see shortly.
+
+**Ask students**
+
+-   Opening question to the room: "A study with 20 per group reports a significant effect of d = 0.7. What's your best guess about the true effect?" Smaller than 0.7, probably much smaller. The significance filter only lets through big estimates.
+-   Follow-up: "Does 'not significant' mean 'no effect'?" No. In the top row, the true effect is 0.2 in every single study, and about 92 percent of them are not significant. Absence of evidence isn't evidence of absence, especially in small studies.
+-   Follow-up: "Does 'significant' mean 'important'?" No. With a big enough sample, a trivially small effect is significant. Significance is about distinguishing from zero, not about size.
+-   If the room is quiet, point at the 20-per-group row and ask: "What's the smallest estimate that could get published here?"
+-   Close with: "In small studies, 'significant' and 'overestimated' travel together."
+
+**Teaching detail**
+
+-   The rule "estimate divided by its standard error, compared with about 2" is the z-test. t-tests with small samples use a slightly larger cutoff, but the intuition is the same.
+-   The power values in the table (about 8%, 30%, 80%) come from 300 simulated studies per row. With many more simulations the values are about 10%, 29%, and 81% (the hidden backup slide "What is statistical power?" and the winner's-curse figure use those). Both approximate the same quantity.
+-   Power misconceptions to head off: power is not the probability that your hypothesis is true, and "post hoc power" computed from your observed effect just restates the p-value. To compute power for a study, tools like G\*Power or the `pwr` package in R work; the hard part is guessing the effect size honestly.
+-   Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.
+-   This slide gives students what they need for Ritchie's point that replications find smaller effects than originals, and for the file-drawer simulation and winner's-curse slides later.
+
+### Slide 34: What a p-value is, and what it is not
 
 **Timing:** 3 minutes.
 
@@ -1331,7 +1373,7 @@ The cutoff is a convention. Careers now depend on which side of it a number land
 -   The 89 percent figure is about a sample of introductory psychology textbooks, as Ritchie reports it.
 -   Keep the Higgs number as "about" or "roughly"; Ritchie says about 0.0000003.
 
-### Slide 34: Not every idea is equally likely to be true
+### Slide 35: Not every idea is equally likely to be true
 
 **Timing:** 3 minutes.
 
@@ -1381,7 +1423,7 @@ Bem's precognition studies are the extreme case. The prior is near zero. So nine
 -   The numbers on this slide are illustrative, not estimates for any real field.
 -   Arithmetic to keep handy: 35/80 = 44%; 80/125 = 64%; 3.5/53 is about 7%.
 
-### Slide 35: Why would careful people produce unreliable science?
+### Slide 36: Why would careful people produce unreliable science?
 
 **Timing:** 2 minutes.
 
@@ -1421,7 +1463,7 @@ That's Smaldino and McElreath's point. They built a model of it. Labs that cut c
 -   But he also argues the incentives make bad practice self-sustaining, even for tenured scientists who no longer need to play the game. So fixes must come both top-down (funders, journals, universities) and bottom-up.
 -   Fanelli (2010) is cited in Ritchie; the Leyser line is quoted in Ritchie.
 
-### Slide 36: The file drawer, in one survey program
+### Slide 37: The file drawer, in one survey program
 
 **Timing:** 2 minutes.
 
@@ -1463,7 +1505,7 @@ Before we judge them, think about whether you would have done the same thing.
 -   Common misconception: that the null studies were weaker studies. All of them passed the same program review before fielding, which is what makes this comparison clean.
 -   Ritchie adds a moral argument: "it could be argued that you owe it to those participants to publish the results," and a similar argument applies to research done with someone else's money. That is a direct bridge back to the ethics half of today. Hold it for the closing slide.
 
-### Slide 37: Simulate a field with a file drawer
+### Slide 38: Simulate a field with a file drawer
 
 **Timing:** 2 minutes.
 
@@ -1503,7 +1545,7 @@ And this has a name, the winner's curse. The standard-error figure already showe
 -   The 8 percent is close to the power of this design. At n = 20 per group, power is about 7 to 10 percent (the standard-error figure showed about 8 percent from 300 simulated studies); the published share is a little lower because only results in the predicted direction count, plus simulation noise. If a student spots the difference, that's the answer.
 -   This is the winner's curse. The hidden backup slide "Small studies make the curse worse" shows it across sample sizes if students ask. It explains Ritchie's observation: "Almost all of the replications, even where successful, found that the original studies had exaggerated the size of their effects."
 
-### Slide 38: How would you spot a file drawer?
+### Slide 39: How would you spot a file drawer?
 
 **Timing:** 2 minutes.
 
@@ -1548,7 +1590,7 @@ Now step two. Take your sketch and erase the studies that wouldn't get published
 -   The next slide shows our simulated version, so students can compare it to their sketches.
 -   Ritchie's framing (next slide): reading a funnel plot is like archaeology, where you learn from what is absent.
 
-### Slide 39: Funnel plots: learning from what is missing
+### Slide 40: Funnel plots: learning from what is missing
 
 **Timing:** 3 minutes.
 
@@ -1587,7 +1629,7 @@ His real example is romantic priming: the idea that men shown a picture of an at
 -   Ritchie also cautions that funnel plots can have odd shapes for reasons other than publication bias, especially when the studies differ a lot from each other, and that the approach relies on conjecture to fill the gaps. Asymmetry is not proof.
 -   Formal tools include Egger's regression test and trim-and-fill. All of them assume the missing studies look like the ones we have.
 
-### Slide 40: How to get p \< .05 when nothing is there
+### Slide 41: How to get p \< .05 when nothing is there
 
 **Timing:** 2 minutes.
 
@@ -1632,7 +1674,7 @@ Ritchie gives the simple arithmetic version. If nothing is there and you run fiv
 -   Ritchie's arithmetic (ch. 4): five unrelated tests give a 23 percent chance of at least one false positive; twenty give 64 percent.
 -   If you have time, the hidden backup slide "What p-hacking looks like from the inside" gives two real cases (power posing and the Cornell Food and Brand Lab). Otherwise go straight to "Is this p-hacking?"
 
-### Slide 41: Is this p-hacking?
+### Slide 42: Is this p-hacking?
 
 **Timing:** 3 minutes.
 
@@ -1672,7 +1714,7 @@ Notice the pattern. Almost nothing here is forbidden. What's forbidden is hiding
 -   Our simulation finds that optional stopping alone, starting at 10 per group, adding 5 per group at a time up to 60, and stopping at the first p \< .05, gives a false-positive rate of about 19 percent. Have this number ready for item 4.
 -   The next slide, on p-curves, shows the fingerprint optional stopping and similar practices leave across a literature, and the slide after it shows that fingerprint in real published data.
 
-### Slide 42: The fingerprints of p-hacking: p-curves
+### Slide 43: The fingerprints of p-hacking: p-curves
 
 **Timing:** 2 minutes.
 
@@ -1715,7 +1757,7 @@ These panels are simulations. On the next slide you'll see the same signature, a
 -   p-curve has limits: it assumes the p-values are independent and that you picked the right test from each paper, and heterogeneity across studies complicates it.
 -   On scope: Ritchie's passage describes p-values "from published papers" in general, in the middle of discussing psychologists' and economists' surveys. If a student asks whether the bump is limited to one field, say it is a pattern in published research, not limited to one field.
 
-### Slide 43: Real data: a bump right at 1.96
+### Slide 44: Real data: a bump right at 1.96
 
 **Timing:** 3 minutes.
 
@@ -1756,7 +1798,7 @@ And this is economics, a field with large datasets and a strong statistical cult
 -   The authors' decomposition suggests the inflation is larger in some kinds of articles than others; don't quote specifics without checking the paper.
 -   The published version is AEJ: Applied 8(1): 1–32. Replication data are on openICPSR.
 
-### Slide 44: One cascade, four biases
+### Slide 45: One cascade, four biases
 
 **Timing:** 2 minutes.
 
@@ -1797,7 +1839,7 @@ So a doctor reading the literature would see an almost uniformly positive pictur
 -   Ritchie notes a similar pattern for psychotherapy trials.
 -   The COMPare project found that of 67 trials in the top five medical journals, only 9 reported all their registered outcomes; 354 registered outcomes disappeared and 357 new ones appeared.
 
-### Slide 45: Ideas for fixing it
+### Slide 46: Ideas for fixing it
 
 **Timing:** 2 minutes.
 
@@ -1834,7 +1876,7 @@ A stricter threshold, p \< .005. It cuts false positives, but it cuts power too,
 -   The Scheel, Schijen, and Lakens (2021) figures are not in Ritchie; they come from the existing notes. Verify before citing.
 -   Orben and Przybylski: Ritchie reports the number of defensible specifications ran from hundreds to (pared down) twenty thousand across their three datasets, so "thousands" is a fair summary.
 
-### Slide 46: What changed after registration became mandatory
+### Slide 47: What changed after registration became mandatory
 
 **Timing:** 2 minutes.
 
@@ -1865,7 +1907,7 @@ Seventeen of thirty trials, 57 percent, found a significant benefit before regis
 -   The "2000" cutoff is the authors' analytic choice, tied to ClinicalTrials.gov beginning to require prospective declaration of primary and secondary outcomes, itself rooted in the 1997 FDA Modernization Act; major journals added their own prospective-registration requirements shortly after 2001. There isn't one clean statute or date to cite; "around 2000" is the accurate phrasing.
 -   The authors are explicit that this is an association, not proof of causation, matching the caveat already given on the "Ideas for fixing it" slide.
 
-### Slide 47: Ethics and credibility are the same problem
+### Slide 48: Ethics and credibility are the same problem
 
 **Timing:** 2 minutes.
 
@@ -2264,48 +2306,6 @@ Ritchie's reproducibility examples, to have in your pocket:
 -   7 of 18 recommendation-algorithm conference papers could be reproduced.
 
 The National Academies (2019) report is the reference if students want formal definitions.
-
-### Backup: What "statistically significant" means
-
-**Timing:** About 4 minutes, with three quick questions to the whole room. Make sure the "two standard errors" rule lands; the p-value slide leans on it, and so do the file-drawer and winner's-curse slides later.
-
-**Script**
-
-So what does "statistically significant" actually mean?
-
-Here's the working version. Take your estimate. Divide it by its standard error. If the result is bigger than about 2, in either direction, the result is significant at the .05 level. The exact cutoff is 1.96, but 2 is close enough to think with.
-
-The logic: if the true effect were zero, estimates would bounce around zero with that standard error. Landing more than two standard errors away from zero happens only about 5 percent of the time by chance. So when we see it, we say the result is unlikely to be pure noise. That's what the dashed lines on the last slide mark: between them, we can't rule out noise; beyond them, we call it significant.
-
-\[Click to reveal the table.\]
-
-Now put that rule together with the standard errors. With 20 per group, the standard error is 0.32, so an estimate has to be beyond plus or minus 0.62 to count as significant. With 100 per group, beyond 0.28. With 400, beyond 0.14.
-
-The last column is what happened in our 300 simulated studies per row, where the true effect really is 0.2. At 20 per group, only about 8 percent came out significant. At 100, about 30 percent. At 400, about four out of five.
-
-That last column has a name: **power**. Power is the chance that a study detects an effect that's really there. Think of a metal detector on a beach: power is the chance it beeps when there really is a coin under the sand. It depends on three things: how big the effect is, how many people you have, and how strict the threshold is. The usual target is 80 percent. With 20 per group and a small effect, you have about 8 percent. You'd miss a real effect more than nine times out of ten. Keep the word; it comes back on the base-rate slide and the winner's-curse slide.
-
-\[Click to reveal the key line.\]
-
-Here's the punchline. The true effect is 0.2. With 20 per group, you can't be significant unless your estimate is above 0.62, more than three times the truth. So every significant small study is a big overestimate, by construction. Nobody cheated. That's just what the significance filter does to noisy estimates.
-
-Hold onto this. It's why published effects shrink when people replicate them, and it's the engine behind the file drawer we'll see shortly.
-
-**Ask students**
-
--   Opening question to the room: "A study with 20 per group reports a significant effect of d = 0.7. What's your best guess about the true effect?" Smaller than 0.7, probably much smaller. The significance filter only lets through big estimates.
--   Follow-up: "Does 'not significant' mean 'no effect'?" No. In the top row, the true effect is 0.2 in every single study, and about 92 percent of them are not significant. Absence of evidence isn't evidence of absence, especially in small studies.
--   Follow-up: "Does 'significant' mean 'important'?" No. With a big enough sample, a trivially small effect is significant. Significance is about distinguishing from zero, not about size.
--   If the room is quiet, point at the 20-per-group row and ask: "What's the smallest estimate that could get published here?"
--   Close with: "In small studies, 'significant' and 'overestimated' travel together."
-
-**Teaching detail**
-
--   The rule "estimate divided by its standard error, compared with about 2" is the z-test. t-tests with small samples use a slightly larger cutoff, but the intuition is the same.
--   The power values in the table (about 8%, 30%, 80%) come from 300 simulated studies per row. With many more simulations the values are about 10%, 29%, and 81% (the hidden backup slide "What is statistical power?" and the winner's-curse figure use those). Both approximate the same quantity.
--   Power misconceptions to head off: power is not the probability that your hypothesis is true, and "post hoc power" computed from your observed effect just restates the p-value. To compute power for a study, tools like G\*Power or the `pwr` package in R work; the hard part is guessing the effect size honestly.
--   Salganik calls power analysis an ethical tool: an underpowered study puts people through the procedure with little chance of learning anything.
--   This slide gives students what they need for Ritchie's point that replications find smaller effects than originals, and for the file-drawer simulation and winner's-curse slides later.
 
 ### Backup: What is statistical power?
 
