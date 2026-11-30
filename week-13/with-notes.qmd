@@ -616,11 +616,11 @@ Notice the pattern. Each set of rules came after something went wrong. That's wh
 ## Four principles {#principles}
 
 ::: question-list
-**Respect for persons.** Treat people as autonomous; don't do things to them without consent, even if you think it's harmless.
+**Respect for persons.** Treat people as autonomous; don't do things to them without consent, even if you think it's harmless. *E.g., Henrietta Lacks: cells taken from her in 1951 without her knowledge, used in research for decades before her family found out.*
 
-**Beneficence.** Do no harm; maximize benefits and minimize risks, including risks to people outside the study.
+**Beneficence.** Do no harm; maximize benefits and minimize risks, including risks to people outside the study. *E.g., the Guatemala STD experiments (1946–48): subjects' spouses, never enrolled or informed, were infected too.*
 
-**Justice.** Distribute the burdens and benefits of research fairly.
+**Justice.** Distribute the burdens and benefits of research fairly. *E.g., Tuskegee: the burden fell on poor Black sharecroppers denied treatment; the benefits of the knowledge went elsewhere.*
 
 **Respect for law and public interest.** Comply with law and terms of service, or break them openly; be transparent and accountable.
 :::
@@ -630,7 +630,7 @@ Quick test: would you be comfortable if your procedures were on the front page o
 :::
 
 ::: source
-Sources: Belmont Report (1979); Menlo Report (2011); Salganik (2018), section 6.4.
+Sources: Belmont Report (1979); Menlo Report (2011); Salganik (2018), section 6.4; Presidential Commission for the Study of Bioethical Issues, *Ethically Impossible* (2011); Skloot, *The Immortal Life of Henrietta Lacks* (2010).
 :::
 
 ::: notes
@@ -642,15 +642,15 @@ Four principles. I'll take each one with a case we've already seen.
 
 \[Point to Respect for persons.\]
 
-Respect for persons. All three cases did things to people without consent. Salganik is firm here: researchers "should not do things to people without their consent ... even if the researcher thinks that the thing ... is harmless, or even beneficial."
+Respect for persons. All three cases did things to people without consent. Salganik is firm here: researchers "should not do things to people without their consent ... even if the researcher thinks that the thing ... is harmless, or even beneficial." The historical case is Henrietta Lacks: in 1951, Johns Hopkins doctors took a sample of her cervical tumor during treatment, without her knowledge or consent. Her cells, HeLa, turned out to divide indefinitely in culture — the first immortalized human cell line — and were distributed and commercialized worldwide for decades. Her family didn't learn she was the source until the 1970s, after a researcher contacted them seeking blood samples. In 2023, her estate reached a settlement with Thermo Fisher Scientific over commercial use of the cells (terms confidential).
 
 \[Point to Beneficence.\]
 
-Beneficence has two steps. First, a technical risk-benefit analysis. Second, an ethical judgment about whether that balance is acceptable. And it covers harms to systems, not just people. If Restivo and van de Rijt had flooded Wikipedia with awards in their experiment, they could have disrupted Wikipedia's award culture.
+Beneficence has two steps. First, a technical risk-benefit analysis. Second, an ethical judgment about whether that balance is acceptable. And it covers harms to systems, not just people. If Restivo and van de Rijt had flooded Wikipedia with awards in their experiment, they could have disrupted Wikipedia's award culture. It also covers harm to people who were never subjects at all. From 1946–48, US Public Health Service researchers under Dr. John Cutler deliberately exposed Guatemalan prisoners, soldiers, psychiatric patients, and sex workers — at least 1,300 people, by the Presidential Bioethics Commission's count — to syphilis, gonorrhea, and chancroid, without consent, to test whether penicillin could prevent infection. Some of those men then infected wives and partners who were never enrolled in the study and never had a chance to consent to anything. The experiments were buried until historian Susan Reverby found the records in 2005 and published in 2010; President Obama personally apologized to Guatemala's president that October.
 
 \[Point to Justice.\]
 
-Justice. In the Parler case, the risk of being identified falls on everyone in the archive, including bystanders and people misidentified by amateurs, while the benefit goes to researchers, journalists, and the public. Emotional Contagion, oddly, scores well here: a random sample of the people most likely to benefit.
+Justice. In the Parler case, the risk of being identified falls on everyone in the archive, including bystanders and people misidentified by amateurs, while the benefit goes to researchers, journalists, and the public. Emotional Contagion, oddly, scores well here: a random sample of the people most likely to benefit. The textbook historical case is Tuskegee (1932–1972): 600 Black men in Macon County, Alabama — 399 with syphilis, 201 without — were enrolled under the pretense of treatment for "bad blood" and never told their actual diagnosis. When penicillin became the standard cure in 1947, the researchers kept it from them so the study of untreated disease progression could continue. By the time a whistleblower ended it in 1972, 128 men had died of syphilis or related complications, 40 wives had been infected, and 19 children had been born with congenital syphilis. The burden of the research fell entirely on poor, rural, Black men who had the least power to refuse; the medical knowledge it produced benefited everyone else. This is the case the Belmont Report itself was written in response to, and it's the one most often used to illustrate Justice specifically: not "was anyone harmed," but "who was selected to bear the risk, and who gets the benefit."
 
 \[Point to Respect for law and public interest.\]
 
