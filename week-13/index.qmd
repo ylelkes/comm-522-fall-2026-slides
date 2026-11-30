@@ -2441,6 +2441,8 @@ One more term, and then we're done with definitions. The share of studies that c
 
 **Significant at .05** ≈ the estimate is more than about **2 standard errors** away from zero.
 
+> **Power:** if an effect is real, the chance a study of this size detects it (comes out significant).
+
 :::: fragment
 ::: small-table
 | Per group | Standard error | Significant only if beyond | **Power**: share significant (true effect 0.2) |
@@ -2649,7 +2651,7 @@ Keep the word in your pocket. It comes up in the very next slide.
 
 ## Not every idea is equally likely to be true {#ideas-base-rate}
 
-Imagine a field tests **1,000 ideas**. **10%** are true. Power is **35%**. α = .05.
+Imagine a field tests **1,000 ideas**. **10%** are true. **Power** — the chance a study detects a true effect — is **35%**. α = .05.
 
 :::: fragment
 ::: small-table
@@ -2720,10 +2722,12 @@ Bem's precognition studies are the extreme case. The prior is near zero. So nine
 
 ## Why would careful people produce unreliable science? {#incentives}
 
+::: fragment
 -   Positive results in the literature: **70%** (space science) to **91.5%** (psychology/psychiatry)
 -   Journals reward novelty: "a lot of holes in the ground but no buildings"
 -   Careers count papers, journal prestige, grants
 -   Replications and null results are hard to publish, and earn little credit
+:::
 
 ::: {.fragment .key-line}
 Nobody needs to cheat. A system that selects on results will **evolve** unreliable findings.
@@ -2739,6 +2743,10 @@ Sources: Ritchie (2020), chs. 4 and 8; Fanelli (2010); Leyser quoted in Ritchie;
 **Script**
 
 So here's the puzzle. Most scientists are careful, honest people. Why would careful people produce unreliable science?
+
+\[Pause. Ask the room before revealing anything: "Nobody in this literature is cheating. So how does unreliable science still get produced?" Take two or three answers.\]
+
+\[Click to reveal the bullets.\]
 
 \[Point to the first bullet.\] Start with what gets published. Daniele Fanelli checked almost 2,500 papers for whether the first hypothesis they tested was supported. The lowest rate of positive results was in space science: 70 percent. Psychology and psychiatry topped the list at 91.5 percent. Ritchie's comment is that this "isn't just high, it's unrealistically high." Think back to the last slide. With typical power, if researchers were testing honest hypotheses, far more results would be null.
 

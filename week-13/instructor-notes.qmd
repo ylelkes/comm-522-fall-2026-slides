@@ -1389,6 +1389,10 @@ Bem's precognition studies are the extreme case. The prior is near zero. So nine
 
 So here's the puzzle. Most scientists are careful, honest people. Why would careful people produce unreliable science?
 
+\[Pause. Ask the room before revealing anything: "Nobody in this literature is cheating. So how does unreliable science still get produced?" Take two or three answers.\]
+
+\[Click to reveal the bullets.\]
+
 \[Point to the first bullet.\] Start with what gets published. Daniele Fanelli checked almost 2,500 papers for whether the first hypothesis they tested was supported. The lowest rate of positive results was in space science: 70 percent. Psychology and psychiatry topped the list at 91.5 percent. Ritchie's comment is that this "isn't just high, it's unrealistically high." Think back to the last slide. With typical power, if researchers were testing honest hypotheses, far more results would be null.
 
 \[Point to the second bullet.\] Journals reward novelty. Ottoline Leyser's line: if all you do is groundbreaking, you end up with a lot of holes in the ground but no buildings.
